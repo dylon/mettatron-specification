@@ -1,0 +1,11 @@
+description: "PHE-007 (case default): (Empty default) used when key evaluation fails"
+profile: core
+results:
+  - atoms: ["fallback"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: PHE-007
+petta_observation: {results: [["fallback"]], stdout: "fallback\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

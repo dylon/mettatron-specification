@@ -1,0 +1,25 @@
+description: "PT translator: test — runs expression, compares with expected. Both MTT + PT print the side-effect line; MTT returns Unit, PT returns `true`."
+profile: core
+results:
+  - atoms: ["()"]
+stdout: "is 3, should 3. ✅\n"
+stderr: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+post_rebase_classification:
+  he_mtt: text-cosmetic
+  pt_mtt: text-cosmetic
+petta_observation:
+  results: [["true"]]
+  stdout: "is 3, should 3. ✅ \ntrue\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects:
+    - {index: 0, kind: stdout, scope: directive, target: stdout, payload: "is 3, should 3. ✅"}
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Both implementations print the test summary; result-tag differs (Unit vs true) and PT appends a trailing space + extra `true` line. Treat as text-cosmetic."

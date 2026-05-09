@@ -1,0 +1,129 @@
+{
+  "total": 100,
+  "config": {
+    "n": 100,
+    "max_depth": 4,
+    "seed": 42
+  },
+  "skip_impls": [],
+  "histogram": {
+    "same": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "mettatron-semantic-extension": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "mettatron-semantic-restriction": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "tier-divergent": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "mork-form-only": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "rholang-only": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "feature-gated": {
+      "he_vs_mtt": 100,
+      "pt_vs_mtt": 100,
+      "he_vs_pt": 100
+    },
+    "host-dependent": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "host-scheduler-dependent": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "text-cosmetic": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "he-compat-library-gap": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    },
+    "pending": {
+      "he_vs_mtt": 0,
+      "pt_vs_mtt": 0,
+      "he_vs_pt": 0
+    }
+  },
+  "error_counts": {
+    "he": 12,
+    "mtt": 0,
+    "pt": 0,
+    "harness": 0
+  },
+  "concept_check": {
+    "matched": 5,
+    "unmappable": 0,
+    "no_concept_id": 95,
+    "mismatch_count": 0,
+    "mismatches": []
+  },
+  "coverage": {
+    "atom_kinds": {
+      "Symbol": 100,
+      "Variable": 57,
+      "GroundedInt": 0,
+      "GroundedFloat": 63,
+      "GroundedString": 44,
+      "GroundedBool": 47,
+      "Expression": 75,
+      "Quoted": 37,
+      "Empty": 5,
+      "Wildcard": 21,
+      "BareDollar": 0
+    },
+    "directive_kinds": {
+      "eval": 173,
+      "add_atom": 72,
+      "comment": 13,
+      "empty_program": 14
+    },
+    "depth_distribution": {
+      "0": 25,
+      "1": 15,
+      "2": 14,
+      "3": 9,
+      "4": 37,
+      "5": 0
+    },
+    "concept_ids_hit": {}
+  },
+  "build_features": {
+    "he": {
+      "status": "available",
+      "version": "metta-repl 0.2.10"
+    },
+    "mtt": {
+      "status": "missing-binary",
+      "expected": ""
+    },
+    "pt": {
+      "status": "probe-failed",
+      "error": "[Errno 8] Exec format error: '/home/dylon/Workspace/f1r3fly.io/PeTTa/run.sh'",
+      "mork_ffi": "missing"
+    }
+  }
+}

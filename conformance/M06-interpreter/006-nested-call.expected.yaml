@@ -1,0 +1,10 @@
+description: "M06 interpreter: nested function call preserves stack discipline"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["24"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

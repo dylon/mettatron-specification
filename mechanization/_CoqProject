@@ -1,0 +1,46 @@
+-Q . MettaTronSpec
+
+# Core
+Atoms.v
+Bindings.v
+Matching.v
+Spaces.v
+
+# Kernel + interpreter
+Kernel.v
+Seck.v
+SeckAdequacy.v
+Interpreter.v
+Adequacy.v
+
+# Type system
+Types.v
+
+# Grounded ops
+Grounded.v
+
+# Modules
+Modules.v
+
+# MeTTaTron-only
+MorkForms.v
+TierEquiv.v
+
+# Bisimilarity
+Observations.v
+Bisimilarity.v
+HEDivergences.v
+PeTTaDivergences.v
+MORK.v
+Rholang.v
+Determinism.v
+
+# Worked examples
+Examples/SmallSubLang.v
+Examples/MettaTronMini.v
+Examples/JointBisim.v
+Examples/ArithBisim.v
+Examples/MorkExec.v
+
+# Research notes
+ResearchNotes/WorkpoolScaling.v

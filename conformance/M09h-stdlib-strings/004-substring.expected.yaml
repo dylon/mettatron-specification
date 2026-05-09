@@ -1,0 +1,8 @@
+description: "M09h strings: substring via car"
+profile: kernel
+results:
+  - atoms: ["a"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

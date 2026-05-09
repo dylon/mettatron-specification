@@ -1,0 +1,9 @@
+description: "M07 typing: get-type returns asserted type for symbol"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: ["Number"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

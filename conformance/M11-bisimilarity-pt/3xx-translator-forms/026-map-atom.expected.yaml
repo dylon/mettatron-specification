@@ -1,0 +1,10 @@
+description: "PT translator: map-atom — SWI maplist over a tuple; MTT + PT agree"
+profile: core
+results:
+  - atoms: ["(2 4 6)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+petta_observation: {results: [["(2 4 6)"]], stdout: "(2 4 6)\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

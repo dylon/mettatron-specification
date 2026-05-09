@@ -1,0 +1,18 @@
+description: "M16 tier-consistency: Ext-3 Empty propagation identical across tiers"
+profile: full
+features:
+  - tier-2-jit
+results:
+  - atoms: []   # Empty result; branch annihilated
+  - atoms: []
+  - atoms: []
+stdout: ""
+errors: []
+terminates: true
+classification: tier-divergent
+ledger_id: MTT-TI-001
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: normative   # MUST match T0 via demotion (R.5)
+  jit2: normative   # MUST match T0 via demotion (R.5)

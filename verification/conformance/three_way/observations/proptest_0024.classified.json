@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0024",
+  "program": "! (100)\n! '((((Empty 9223372036854775807) $y)) ((\"\\n\" (False 1e-300) -1.5e+200) True) '100)\n! (\"hello\" () _)\n! &self\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

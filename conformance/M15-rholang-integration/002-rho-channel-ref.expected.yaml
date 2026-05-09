@@ -1,0 +1,8 @@
+description: "M15 rholang: SpaceRef to Rholang channel (host-dependent)"
+profile: kernel
+results:
+  - atoms: ["%Undefined%"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

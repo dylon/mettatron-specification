@@ -1,0 +1,11 @@
+description: "M06 interpreter: rule definitions interleaved with directives, recursive calls"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["16"]
+  - atoms: ["27"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

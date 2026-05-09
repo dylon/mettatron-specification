@@ -1,0 +1,9 @@
+description: "M09d comparison: <="
+profile: kernel
+results:
+  - atoms: ["True"
+  - atoms: ["False"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

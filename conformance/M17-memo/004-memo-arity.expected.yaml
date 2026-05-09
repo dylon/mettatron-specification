@@ -1,0 +1,10 @@
+description: "M17 memo: distinct arity-keyed args"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["6"]
+  - atoms: ["8"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

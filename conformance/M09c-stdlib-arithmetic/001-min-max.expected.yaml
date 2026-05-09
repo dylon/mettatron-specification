@@ -1,0 +1,10 @@
+description: "M09c arith: min and max"
+profile: core
+results:
+  - atoms: ["3"]
+  - atoms: ["7"]
+  - atoms: ["-5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

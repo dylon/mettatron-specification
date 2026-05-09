@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-V3: quote — empirical: parsed as normal Expression, not Quoted atom variant"
+profile: core
+results:
+  - atoms: ["(quote foo)"]
+  - atoms: ["(quote (+ 1 2))"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+ledger_id: MTT-HE-V3

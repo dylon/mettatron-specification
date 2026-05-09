@@ -1,0 +1,24 @@
+description: "Ext-1: get-metatype of zero-result inner-eval — XFAIL pending Ext-1 implementation/specification clarification"
+profile: core
+features: []
+results: []   # empirical: MeTTaTron returns [] (no Undefined emission)
+stdout: ""
+stderr: ""
+errors: []
+terminates: true
+order_significant: false
+tiers:
+  tree-walker: xfail
+  bytecode: xfail
+  jit1: xfail
+  jit2: xfail
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: feature-gated   # Ext-1 retained behind --feature he-compat post-rebase
+  pt_mtt: feature-gated   # PT-canonical does not have Ext-1; gated under HE-compat
+ledger_id: MTT-HE-001
+status: xfail
+status_reason: "Ext-1 'Undefined' return is documented in MeTTaTron_specific.md but the regression test is explicitly deferred (mettatron_extensions_regression.rs:40-42) because the syntactic trigger is unclear. Empirical: MeTTaTron currently returns []."
+he_observation:
+  results: []
+  stderr: "<undefined or error in HE>"

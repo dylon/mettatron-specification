@@ -1,0 +1,8 @@
+description: "M10 grounded-ffi: cdr-atom"
+profile: kernel
+results:
+  - atoms: ["(2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

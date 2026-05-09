@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-019: bidirectional matching narrowed to PT unification post-rebase"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["ok"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-restriction
+ledger_id: MTT-HE-019

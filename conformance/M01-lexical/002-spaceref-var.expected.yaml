@@ -1,0 +1,8 @@
+description: "M01 lexical: &self resolves to a SpaceHandle (Space 0 \"self\")"
+profile: kernel
+results:
+  - atoms: ['(Space 0 "self")']
+stdout: ""
+errors: []
+terminates: true
+classification: same

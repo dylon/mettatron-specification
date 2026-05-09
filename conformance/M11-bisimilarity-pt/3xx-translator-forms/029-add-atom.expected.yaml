@@ -1,0 +1,22 @@
+description: "PT translator: add-atom — direct call without translating first two args. MTT returns Unit + atom in space; PT returns `true` + atom."
+profile: core
+results:
+  - atoms: ["()"]
+  - atoms: ["(foo bar)"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+post_rebase_classification: {he_mtt: text-cosmetic, pt_mtt: text-cosmetic}
+petta_observation:
+  results: [["true"], ["(foo bar)"]]
+  stdout: "true\n(foo bar)\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: dynamic-db, scope: transaction-aware, target: "&self", payload: "(foo bar)"}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Result-tag differs (Unit vs true) — text-cosmetic. The space mutation is identical."

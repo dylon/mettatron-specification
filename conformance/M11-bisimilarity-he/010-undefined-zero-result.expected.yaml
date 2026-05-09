@@ -1,0 +1,14 @@
+description: "M11 Ext-1: get-metatype on no-rule call — empirically returns Expression (not Undefined)"
+profile: core
+results:
+  - atoms: ["Expression"]    # empirical: returns Expression for unevaluated forms
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: feature-gated
+ledger_id: MTT-HE-001
+status: xfail
+status_reason: "Ext-1 'Undefined' return is documented but empirical behaviour is Expression. M11/001 covers (empty) variant; this fixture covers the call-with-no-rule variant."

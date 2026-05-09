@@ -1,0 +1,12 @@
+description: "M11 MTT-HE-009: printing format (text-cosmetic divergence)"
+profile: core
+results:
+  - atoms: ["1"]
+  - atoms: ['"hi"']
+  - atoms: ["True"]
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+ledger_id: MTT-HE-009

@@ -1,0 +1,8 @@
+description: "M12 conformance-meta: trivial harness self-test"
+profile: kernel
+results:
+  - atoms: ["2"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

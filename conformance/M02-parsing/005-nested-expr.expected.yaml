@@ -1,0 +1,8 @@
+description: "M02 parsing: nested expression depth"
+profile: kernel
+results:
+  - atoms: ["10"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,9 @@
+description: "M03 matching: pattern matches tuple structure"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["a"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

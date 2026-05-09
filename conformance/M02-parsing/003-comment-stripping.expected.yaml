@@ -1,0 +1,9 @@
+description: "M02 parsing: line comments stripped before parsing; directives interleaved with comments"
+profile: kernel
+results:
+  - atoms: ["1"]
+  - atoms: ["2"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

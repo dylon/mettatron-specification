@@ -1,0 +1,57 @@
+profile: petta-compat
+description: |
+  MeTTaTron PeTTa-compatibility profile. POST-REBASE CANONICAL: this is
+  the canonical conformance gate after the MTT-on-PeTTa re-base
+  (App I §I.10). Every concept-row in App J with `pt_mtt_class = same`
+  MUST pass. The pre-rebase HE-aligned shape is retained under
+  --feature he-compat (mettatron-he-compat.yaml).
+spec_version: mettatron-spec-1.0.0-draft
+canonical: true   # post-rebase canonical profile
+
+required_categories:
+  - M00-smoke
+  - M01-lexical
+  - M02-parsing
+  - M03-matching        # post-rebase: Prolog unification (PHE-006)
+  - M04-spaces           # post-rebase: MM2-on-MORK substrate
+  - M05-kernel-semantics # post-rebase: SECK with PT-aligned kontinuations (§06.12)
+  - M06-interpreter
+  - M07-typing           # post-rebase: Prolog-predicate types (PHE-008)
+  - M08-modules          # post-rebase: imports catch-and-fail (PHE-010)
+  - M11-PT               # PT-axis cross-impl tests
+  - M16-tiered           # tier-equivalence enforced
+
+optional_features:
+  - mork    # MORK forms (partial PT overlap)
+  - mork-mm2  # MM2 query language (PT primitive substrate)
+  - rholang # Rholang RSpace bridge (MTT-only)
+  - tier-2-jit
+  - tier-3-jit
+
+sub_profile: ST
+
+expected_failures:
+  # Cut-bisim is a follow-up theorem (plan §C.13, §06.12.2).
+  # The canonical profile excludes cut-using tests in v1.0.
+  - test: M07-cut-fragment/*
+    reason: "Cut-bisim deferred per §06.12.2; canonical is cut-free fragment"
+  # Host-scheduler-dependent tests (RNG, threads).
+  - test: M11-PT/006-random
+    reason: "host-scheduler-dependent per PHE-011"
+  - test: M11-PT/010-concurrency
+    reason: "host-scheduler-dependent per MTT-PT-010"
+  # MTT-only forms: classified mork-form-only / rholang-only.
+  - test: M14-mork-forms/*
+    reason: "MORK forms are MTT-only (mork-form-only class)"
+  - test: M15-rholang-integration/*
+    reason: "Rholang bridge is MTT-only (rholang-only class)"
+
+# Post-rebase reclassifications: tests that previously XFAILed now pass
+# (because MTT now realizes PT semantics). Tracked here for migration audit.
+post_rebase_now_passing:
+  - test: M11/003-ext3-plus-empty-via-pt
+    note: "Ext-3 retired from canonical; PT branch failure achieves equivalent obs"
+  - test: M11/006-ext6-cartesian-via-pt
+    note: "Ext-6 emerges via disjunction translation post-rebase"
+  - test: M11/017-type-fixpoint
+    note: "Type-fixpoint moved to HE-compat; canonical doesn't require it"

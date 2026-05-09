@@ -1,0 +1,5 @@
+; M03 matching: multiple rules fire (non-determinism)
+(= (color) red)
+(= (color) green)
+(= (color) blue)
+!(color)

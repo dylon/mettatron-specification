@@ -1,0 +1,21 @@
+description: "PT translator: |-> — generates Prolog lambda_N. MTT errors (treats |-> as binary op on 7, fails type); PT returns partial closure unevaluated (it's data, not a call)."
+profile: core
+results:
+  - atoms: ["(Error * requires Number arguments IncorrectArgument)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: [["(partial lambda_1 (7))"]]
+  stdout: "(partial lambda_1 (7))\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: dynamic-db, scope: registry, target: lambda_1, payload: lambda-defined}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT does not implement |-> as a translator form; the syntactic position of `(|-> $x ...)` makes MTT try to evaluate `*` against the wrong shape. PT registers a fresh lambda_1 predicate as a side effect and returns the partial closure."

@@ -1,0 +1,16 @@
+description: "M18: JIT runtime bails to T0 on deep recursion; user observes done"
+profile: full
+features:
+  - tier-2-jit
+results:
+  - atoms: []
+  - atoms: ["done"]
+stdout: ""
+errors: []
+terminates: true
+classification: tier-divergent
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: normative
+  jit2: normative

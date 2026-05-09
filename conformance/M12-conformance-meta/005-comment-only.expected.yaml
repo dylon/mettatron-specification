@@ -1,0 +1,7 @@
+description: "M12 conformance-meta: comment-only program"
+profile: kernel
+results: []
+stdout: ""
+errors: []
+terminates: true
+classification: same

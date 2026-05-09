@@ -1,0 +1,11 @@
+description: "PT control: not — capitalization differs (text-cosmetic)"
+profile: core
+results:
+  - atoms: ["False"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+post_rebase_classification: {he_mtt: text-cosmetic, pt_mtt: text-cosmetic}
+petta_observation: {results: [["false"], ["true"]], stdout: "false\ntrue\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

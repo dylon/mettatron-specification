@@ -1,0 +1,8 @@
+description: "M15 rholang: errors are isolated to MTT layer"
+profile: kernel
+results:
+  - atoms: ["(Error (/ 1 0) Division-by-zero)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M18 jit: small expression JIT-emit (T2/T3)"
+profile: kernel
+results:
+  - atoms: ["17"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0050",
+  "program": "(True 9223372036854775807)\n! ((() '((3.14 foo) (==) ()) ((let) \"a\\nb\" ())))\n! ()\n! ($y (True ()) (((3.14 foo $z) (Empty 2 rulify) _ ()) False 2) False)\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

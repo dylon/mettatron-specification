@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-T1: narrower-than-HE type system; get-type returns metatype"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-restriction
+ledger_id: MTT-HE-T1

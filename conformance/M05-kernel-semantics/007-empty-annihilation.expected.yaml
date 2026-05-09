@@ -1,0 +1,8 @@
+description: "M05 kernel: Empty annihilates eval (MTT Ext-3)"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

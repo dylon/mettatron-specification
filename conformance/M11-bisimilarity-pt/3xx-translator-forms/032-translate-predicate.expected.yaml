@@ -1,0 +1,21 @@
+description: "PT translator: translatePredicate — converts list to direct Prolog goal. MTT errors on + arity (3 args); PT executes via =../2 and returns the freshly-bound variable token."
+profile: core
+results:
+  - atoms: ["(Error + requires 2 arguments, got 3 IncorrectArgument)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: [["$_<gen>"]]
+  stdout: "$_<gen>\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT enforces + arity strictly; PT's translatePredicate constructs a Prolog goal with the bound variable as the result slot, returning the unbound result token (variable name varies per run; alpha_equivalent: true)."

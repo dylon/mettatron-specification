@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-NA1: new-state allocates a State handle (not yet exposed via &state)"
+profile: core
+results:
+  - atoms: ["(State 1)"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+ledger_id: MTT-HE-NA1

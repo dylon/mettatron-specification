@@ -1,0 +1,10 @@
+description: "M14 MORK forms: lookup requires conjunction-shaped success branch"
+profile: full
+features: [mork]
+results:
+  - atoms: ["(Error lookup success branch must be a conjunction (,) key)"]
+stdout: ""
+errors: []
+terminates: true
+classification: mork-form-only
+ledger_id: MTT-HE-012

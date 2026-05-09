@@ -1,0 +1,10 @@
+description: "M07 typing: get-type returns built-in types for literals"
+profile: kernel
+results:
+  - atoms: ["Number"]
+  - atoms: ["String"]
+  - atoms: ["Bool"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

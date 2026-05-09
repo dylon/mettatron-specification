@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-M1: module manifest visibility — kernel arithmetic in canonical module context"
+profile: core
+results:
+  - atoms: ["101"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+ledger_id: MTT-HE-M1

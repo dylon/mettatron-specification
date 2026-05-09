@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0023",
+  "program": "! ((1.5) ($z) (($n ($x \"\\n\" if True) '(&self g)) -9223372036854775808 True (\"hello\" \"\\n\" (1e-300 let lookup))) ())\n! ($n () 3.14)\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

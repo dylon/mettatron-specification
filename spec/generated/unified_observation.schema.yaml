@@ -1,0 +1,170 @@
+# Unified observation envelope for 3-way bisimilarity harness.
+#
+# This schema is the canonical fixture format consumed by
+# `verification/observation_diff.py` and emitted into
+# `conformance/three_way/observations/<fixture>.classified.json`.
+#
+# The schema is a SUPERSET of the three per-spec expected.yaml schemas:
+#   - HE  (metta-specification/conformance/T*/<id>.expected.yaml)
+#   - MTT (mettatron-specification/conformance/M*/<id>.expected.yaml)
+#   - PT  (petta-specification/conformance/P*/<id>.expected.yaml)
+#
+# MTT spec wins for normalization because it has the most expressive
+# observation tuple (10 channels per §20.1.1-20.1.10). Channels absent
+# in HE/PT are marked `null` and treated as `==`-with-itself when both
+# sides absent.
+#
+# Reference:
+#   - mettatron-specification/spec/J-three-way-alignment.md (consumer)
+#   - mettatron-specification/spec/I-divergences.md         (cross-link)
+#   - mettatron-specification/spec/20-bisimilarity.md §20.1 (observation surface)
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://mettatron-spec/unified_observation.schema.yaml
+title: UnifiedObservation
+type: object
+required:
+  - schema_version
+  - test_id
+  - metta_source
+  - profile
+  - observations
+properties:
+  schema_version:
+    const: 1
+  test_id:
+    description: "<suite>/<NNN-name>, e.g. M11-bisimilarity-he/003-ext3-plus-empty"
+    type: string
+    pattern: ^[A-Z][0-9]+[-A-Za-z0-9]*\/[0-9]{3}-[A-Za-z0-9-]+$
+  metta_source:
+    description: Absolute path to the .metta source file
+    type: string
+  profile:
+    enum: [kernel, core, full, he-compat, petta-compat, three-way]
+  features:
+    description: Required feature gates (mork, rholang, fileio, das, etc.)
+    type: array
+    items: { type: string }
+    default: []
+  order_significant:
+    description: Whether result-list order is observable
+    type: boolean
+    default: false
+  alpha_equivalent:
+    description: Whether α-equivalence normalization applies
+    type: boolean
+    default: true
+  effect_order_significant:
+    description: Whether side-effect ordering is observable
+    type: boolean
+    default: false
+  observations:
+    type: object
+    properties:
+      he:        { $ref: "#/$defs/Observation" }
+      mettatron: { $ref: "#/$defs/MTTObservation" }
+      petta:     { $ref: "#/$defs/Observation" }
+  classification:
+    description: Pair-wise §20.12 classifications
+    type: object
+    properties:
+      he_vs_mtt: { $ref: "#/$defs/Class20_12" }
+      pt_vs_mtt: { $ref: "#/$defs/Class20_12" }
+      he_vs_pt:  { $ref: "#/$defs/Class20_12" }
+  ledger_ids:
+    description: Cross-spec ledger IDs (MTT-HE-NNN, MTT-PT-NNN, PHE-NNN, HE§E.9.2-X)
+    type: array
+    items:
+      type: string
+      pattern: ^(MTT-(HE|PT|TI|RH)-[A-Z0-9]+|PHE-[0-9]{3}|HE-E\.9\.2-[A-Z]+)$
+  pt_only_effects:
+    description: PT effect kinds with no HE/MTT projection (audit only)
+    type: array
+    items: { type: string }
+  notes:
+    type: string
+
+$defs:
+  Observation:
+    type: object
+    required: [results, errors, stdout, stderr, exit_code, terminates, side_effects]
+    properties:
+      results:
+        description: Result atoms per directive (multi-set modulo α)
+        type: array
+        items:
+          type: array
+          items: { type: string }
+      errors:
+        description: Error multi-set per directive
+        type: array
+        items: { type: string }
+      stdout:
+        description: stdout stream after spec-specific normalization
+        type: string
+      stderr:
+        description: stderr stream after spec-specific normalization
+        type: string
+      exit_code:
+        type: integer
+      terminates:
+        type: boolean
+      side_effects:
+        description: Effect events per PT spec/16.1; HE/MTT may project subset
+        type: array
+        items:
+          type: object
+          required: [kind]
+          properties:
+            kind:
+              enum:
+                - stdout
+                - stderr
+                - halt
+                - dynamic-db
+                - nb-store
+                - filesystem
+                - process
+                - prolog-ffi
+                - janus
+                - random
+                - time
+                - thread
+                - swrite
+                - assert
+                - retract
+                - mutex
+            payload: {}
+  MTTObservation:
+    allOf:
+      - $ref: "#/$defs/Observation"
+      - type: object
+        properties:
+          mork_trie:
+            description: MORK byte-trie quotient (§20.1.6)
+            oneOf:
+              - { type: "null" }
+              - { type: object }
+          rholang_events:
+            description: RSpace produce/consume events (§20.1.10)
+            type: array
+            items:
+              type: object
+          tier_used:
+            description: T0/T1/T2/T3 tier that produced this observation
+            enum: [T0, T1, T2, T3]
+  Class20_12:
+    description: Eleven-class taxonomy from §20.12
+    enum:
+      - same
+      - mettatron-semantic-extension
+      - mettatron-semantic-restriction
+      - tier-divergent
+      - mork-form-only
+      - rholang-only
+      - feature-gated
+      - host-dependent
+      - host-scheduler-dependent
+      - text-cosmetic
+      - he-compat-library-gap
+      - pending          # Not yet classified by harness

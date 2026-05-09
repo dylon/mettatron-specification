@@ -1,0 +1,5 @@
+; Translator form: collapse — emits findall(BodyOut, BodyConj, Out)
+(= (xs) 1)
+(= (xs) 2)
+(= (xs) 3)
+!(collapse (xs))

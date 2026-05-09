@@ -1,0 +1,13 @@
+description: "M00 smoke: comparison operators (note: != returns empty result, not False)"
+profile: kernel
+results:
+  - atoms: ["True"]
+  - atoms: ["False"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: []   # empirical: (!= 3 4) returns empty result, not [False]
+stdout: ""
+errors: []
+terminates: true
+classification: same

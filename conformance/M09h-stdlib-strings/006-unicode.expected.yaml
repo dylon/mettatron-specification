@@ -1,0 +1,8 @@
+description: "M09h strings: unicode chars"
+profile: kernel
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

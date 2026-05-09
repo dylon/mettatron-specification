@@ -1,0 +1,14 @@
+description: "M11 Ext-4 amplifier: unary minus produces negation"
+profile: core
+results:
+  - atoms: ["-5"]
+  - atoms: ["3"]
+  - atoms: ["0"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: same
+ledger_id: MTT-HE-004

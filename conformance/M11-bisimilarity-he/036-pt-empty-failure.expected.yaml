@@ -1,0 +1,11 @@
+description: "M11 MTT-PT-003: PT-style branch failure — (empty) annihilates the branch leaving only [1]"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["1"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-PT-003

@@ -1,0 +1,9 @@
+description: "M09c arith: division/modulo by zero produce ArithmeticError"
+profile: core
+results:
+  - atoms: ["(Error Division by zero ArithmeticError)"]
+  - atoms: ["(Error Modulo by zero ArithmeticError)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

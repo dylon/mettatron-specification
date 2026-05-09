@@ -1,0 +1,10 @@
+description: "M11 MTT-RH-EL1: event-log rspace placeholder"
+profile: full
+features: [rholang]
+results:
+  - atoms: ["2"]
+stdout: ""
+errors: []
+terminates: true
+classification: rholang-only
+ledger_id: MTT-RH-EL1

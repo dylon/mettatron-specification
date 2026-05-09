@@ -1,0 +1,8 @@
+description: "M09f set: intersection of disjoint"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

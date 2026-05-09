@@ -1,0 +1,8 @@
+description: "M09g debug: noreduce sentinel"
+profile: kernel
+results:
+  - atoms: ["(noreduce (+ 1 2))"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

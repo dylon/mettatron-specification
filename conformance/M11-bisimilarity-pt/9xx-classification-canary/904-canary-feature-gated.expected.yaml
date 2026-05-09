@@ -1,0 +1,23 @@
+description: "Classification canary: `feature-gated` (§10.2) — module import behind a gate; default profile catches-and-fails on missing modules"
+profile: core
+results:
+  - atoms: ["<host-dependent error message>"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+post_rebase_classification: {he_mtt: feature-gated, pt_mtt: feature-gated}
+ledger_id: MTT-HE-016
+petta_observation:
+  results: ["<host-dependent error message>"]
+  stdout: ""
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status: host-dependent
+status_reason: "Both implementations fail import resolution; the error message contains an absolute filesystem path (host-dependent component)."

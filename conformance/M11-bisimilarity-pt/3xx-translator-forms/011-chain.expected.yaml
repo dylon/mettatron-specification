@@ -1,0 +1,22 @@
+description: "PT translator: chain — same translation as let; MTT + PT agree"
+profile: core
+results:
+  - atoms: ["10"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification:
+  he_mtt: same
+  pt_mtt: same
+petta_observation:
+  results: [["10"]]
+  stdout: "10\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

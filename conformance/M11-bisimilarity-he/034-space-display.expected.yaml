@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-S1: space display is text-cosmetic (Space N name)"
+profile: core
+results:
+  - atoms: ['(Space 0 "self")']
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+ledger_id: MTT-HE-S1

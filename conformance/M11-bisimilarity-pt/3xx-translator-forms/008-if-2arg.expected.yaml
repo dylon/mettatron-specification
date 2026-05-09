@@ -1,0 +1,24 @@
+description: "PT translator: if (2-arg) — fails on non-True. MTT returns [()] (Unit); PT silently fails (no result line)."
+profile: core
+results:
+  - atoms: ["yes"]
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: feature-gated
+petta_observation:
+  results: [["yes"], []]
+  stdout: "yes\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT (post-rebase) returns Unit on the False branch of 2-arg if; PT fails the whole directive (no result). Documented divergence; HE-compat retains MTT shape."

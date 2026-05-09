@@ -1,0 +1,9 @@
+description: "M01 lexical: symbols with special chars"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["1"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

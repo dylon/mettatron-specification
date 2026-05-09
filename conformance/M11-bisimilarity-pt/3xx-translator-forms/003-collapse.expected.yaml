@@ -1,0 +1,26 @@
+description: "PT translator: collapse — findall(BodyOut, BodyConj, Out); MTT emits one line per rule definition, PT silent skips them"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["(1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification:
+  he_mtt: same
+  pt_mtt: same
+petta_observation:
+  results: [["(1 2 3)"]]
+  stdout: "(1 2 3)\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT silent-mode emits empty result lines for non-! directives; PT silent-mode suppresses them entirely. The comparator must skip empty MTT results when matching PT side."

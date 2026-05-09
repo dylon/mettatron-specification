@@ -1,0 +1,9 @@
+description: "M06 interpreter: ! triggers eval"
+profile: kernel
+results:
+  - atoms: ["42"]
+  - atoms: ["101"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,1612 @@
+{
+  "schema_version": 1,
+  "generated_at": "regenerate",
+  "row_count": 156,
+  "harness_classified_concepts": 1,
+  "rows": [
+    {
+      "concept_id": "PARSER-EXEC-DIRECTIVE",
+      "he_pt_class": "text-cosmetic",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-008",
+        "MTT-PT-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-QUOTE-MACRO",
+      "he_pt_class": "text-cosmetic",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-009",
+        "MTT-PT-013"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-DOLLAR",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same after \u03b1",
+      "divergence_ids": [
+        "MTT-PT-002",
+        "MTT-PT-V1",
+        "PHE-002"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-AMPERSAND",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "mettatron-semantic-extension",
+      "divergence_ids": [
+        "MTT-HE-V1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-WILDCARD",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "mettatron-semantic-extension",
+      "divergence_ids": [
+        "MTT-HE-V2",
+        "MTT-HE-V4"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-QUOTE-SIGIL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-V3"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-ESCAPE-UNKNOWN",
+      "he_pt_class": "pending",
+      "he_mtt_class": "pending",
+      "pt_mtt_class": "pending",
+      "divergence_ids": [
+        "HE\u00a7E.9.1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-BARE-DOLLAR",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-NUM-LITERAL",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-RECOVERY",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-BANG-FOO-SINGLE",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-VAR-SEMICOLON",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "PARSER-LEVENSHTEIN-HINT",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-S1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-KIND-FOUR",
+      "he_pt_class": "same",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "mettatron-semantic-extension",
+      "divergence_ids": [
+        "MTT-HE-CJ1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-VAR-ID",
+      "he_pt_class": "same",
+      "he_mtt_class": "same after \u03b1",
+      "pt_mtt_class": "same after \u03b1",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-VAR-ID-EXHAUST",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-T"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-CONJUNCTION",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "mettatron-semantic-extension",
+      "divergence_ids": [
+        "MTT-HE-CJ1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-ALPHA-EQUIV",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-EQUALITY-VARIANTS",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-METATYPE-EMPTY",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "MTT-HE-001",
+        "PHE-004"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-METATYPE-ERROR",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "MTT-HE-002",
+        "PHE-004"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-JUDGMENT",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same (post-rebase)",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-CUSTOM-ASYM",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated (HE-compat only)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006",
+        "HE\u00a7E.9.1-custom-matcher"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-OCCURS-CHECK",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-BINDINGS-MULTI",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-NARROW-VARS",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-narrow-vars"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-FREE-VAR-GROUNDED",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-fv-gnd"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-BIDIRECTIONAL",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-019"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-VAR-DETERMINISM",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MATCH-SPECIFICITY-DEPRECATED",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-018"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-SUBSTRATE",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "host-dependent (MORK-vs-WAM)",
+      "divergence_ids": [
+        "MTT-PT-S1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-INSERTION-ORDER",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-BRANCH-SERIALIZE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-QUERY",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "MTT-PT-S1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-ADD-REMOVE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "PHE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-GET-ATOMS-RETURN",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-Q"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-EVAL",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same (post-rebase)",
+      "divergence_ids": [
+        "PHE-005",
+        "MTT-PT-001"
+      ],
+      "harness_class": {
+        "he_vs_mtt": "mettatron-semantic-extension",
+        "pt_vs_mtt": "same",
+        "he_vs_pt": "feature-gated"
+      }
+    },
+    {
+      "concept_id": "KERNEL-EVALC",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-evalc"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-CHAIN",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-UNIFY",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-CONS-DECONS",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-FUNCTION-RETURN",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-COLLAPSE-BIND",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-SUPERPOSE-BIND",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-METTA",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-CONTEXT-SPACE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-evalc"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-CALL-NATIVE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-EMPTY-ANNIHILATION",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated (HE-compat)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-003",
+        "MTT-HE-003",
+        "MTT-PT-003",
+        "MTT-TI-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-CARTESIAN-NONDET",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated (HE-compat)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-006",
+        "MTT-TI-003"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-PLAN-LIFO",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-FRAME-DEPTH",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "KERNEL-FRAME-EXIT-NARROW",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-narrow-vars"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-METTA-IMPL",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-005"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-INTERPRET-NAT",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-TYPE-CAST-EMPTY",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-type-cast"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-TYPE-FIXPOINT",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "feature-gated (HE-compat)",
+      "pt_mtt_class": "mettatron-semantic-extension (HE-compat)",
+      "divergence_ids": [
+        "MTT-HE-017"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-RUNNER",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "MTT-RH-CS1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TOPLEVEL-MEMO-STATS",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "host-dependent",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "MTT-HE-020"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-SYSTEM-MODEL",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-008",
+        "MTT-PT-004",
+        "MTT-HE-T1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-SUB-DECL",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-sub-decl"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-MATCH-ATOM-WILDCARD",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-tmatch-atom"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-VAR-FRESH",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-MULTI-ALT-SYNTH",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-008"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-VALIDATE-UNIVERSAL",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-validate"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TYPE-GET-TYPE-EMPTY",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-P"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-IMPORT-BASIC",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-010"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-CYCLE-DETECT",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-cycle",
+        "HE\u00a7E.9.2-G"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-RELATIVE-PATH",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-relative-path"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-GIT-IMPORT",
+      "he_pt_class": "same",
+      "he_mtt_class": "mettatron-semantic-extension (gated)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-016",
+        "~~MTT-PT-009~~"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-PRAGMA-SCOPE",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-U"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-MANIFEST",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "mettatron-semantic-extension",
+      "divergence_ids": [
+        "MTT-HE-M1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-STRICT-MODE",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "feature-gated",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "MTT-HE-M2"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MODULE-LOADER-TRAIT",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-mod-loader"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-IF",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-CASE-EMPTY-DEFAULT",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-007"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-LET",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-LET-STAR",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-006"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-SUPERPOSE",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-COLLAPSE",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-CUT",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "mettatron-semantic-restriction (cut scope simplified)",
+      "divergence_ids": [
+        "PHE-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-CATCH-THROW",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-009",
+        "MTT-PT-005"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-NOT",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-REDUCE-SHIM",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "feature-gated (HE-compat retains)",
+      "pt_mtt_class": "same (post-rebase)",
+      "divergence_ids": [
+        "MTT-HE-014"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CTL-PROGN-SHIM",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "feature-gated (HE-compat retains)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-015"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-CONS",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-DECONS",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-INDEX",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-O"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-UNIQUE-ALPHA",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-019 (deprecated)"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-UNIQUE-STRUCT",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same (PT has equivalent)",
+      "divergence_ids": [
+        "MTT-HE-007",
+        "MTT-PT-008"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-SUBTRACTION",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-UNION",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-INTERSECTION",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ATOM-IF-EMPTY",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-S"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-PLUS-EMPTY",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated (HE-compat)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-003",
+        "MTT-PT-003",
+        "MTT-TI-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-UNARY-MINUS",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (HE differs)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-004"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-CARTESIAN-NONDET",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated (HE-compat retains)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-006",
+        "MTT-TI-003"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-MATH-RETURN-TYPE",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-R"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-INT-OVERFLOW",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-int-overflow"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-NAN-INF",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-nan-inf"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-NUMBER-EQ-CROSSVAR",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-number-eq"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-NARY-FOLD-ULP",
+      "he_pt_class": "text-cosmetic",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-NA1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-LT-STRING",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension (HE differs)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-005",
+        "MTT-TI-002"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ARITH-RNG",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-scheduler-dependent",
+      "divergence_ids": [
+        "MTT-PT-006",
+        "PHE-011",
+        "HE\u00a7E.9.2-C"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-ADD-ATOM",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "PHE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-REMOVE-ATOM",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "PHE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-MATCH-OP",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-NEW-SPACE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "SPACE-GET-ATOMS",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-Q"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "DEBUG-TRACE",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-trace"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "DEBUG-PRINTLN",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-println"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "DEBUG-PRINT-ALTERNATIVES",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-print-alt"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "DEBUG-LEVENSHTEIN-HINT",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "MTT-HE-S1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "STR-LT",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "MTT-HE-005"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "STR-CONCAT",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "STR-DISPLAY-VAR",
+      "he_pt_class": "text-cosmetic-or-difference",
+      "he_mtt_class": "text-cosmetic",
+      "pt_mtt_class": "text-cosmetic",
+      "divergence_ids": [
+        "PHE-013",
+        "MTT-HE-S1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "STR-CROSS-HOST-EQ",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-cross-host-eq"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "STR-EQ-CROSS-TYPE",
+      "he_pt_class": "same",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-eq-cross-type"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-SHAPE",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-009",
+        "MTT-PT-005"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-3VS4-RULE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-3vs4"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-DESCRIPTION",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-K"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-NOT-REDUCIBLE",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "feature-gated",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-003"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-INCORRECT-ARG",
+      "he_pt_class": "petta-semantic-difference",
+      "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-009"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-BAD-DAS-PARAM",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-Y"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-FEATURE-NOT-ENABLED",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "feature-gated",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "MTT-HE-G1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-DAS-EMISSION",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-N"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "ERROR-SERVICE-UNAVAILABLE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-service-unavailable"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-GROUNDED-CONTRACT",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "PHE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-C-API",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-c-ffi"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-REGISTER-MODULE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-register-module"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-GIT-MODULE",
+      "he_pt_class": "same",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "HE\u00a7E.9.1-git-module",
+        "MTT-HE-016"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-JANUS-PYTHON",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "FFI-DAS-DISTRIBUTED",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-V",
+        "HE\u00a7E.9.2-W",
+        "HE\u00a7E.9.2-X",
+        "HE\u00a7E.9.2-Y",
+        "HE\u00a7E.9.2-Z",
+        "HE\u00a7E.9.2-AA",
+        "HE\u00a7E.9.2-BB",
+        "HE\u00a7E.9.2-CC",
+        "HE\u00a7E.9.2-DD",
+        "HE\u00a7E.9.2-EE"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CONC-MODEL",
+      "he_pt_class": "host-scheduler-dependent",
+      "he_mtt_class": "host-scheduler-dependent",
+      "pt_mtt_class": "host-scheduler-dependent",
+      "divergence_ids": [
+        "MTT-PT-010",
+        "MTT-HE-CO1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CONC-HAPPENS-BEFORE",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "feature-gated",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CONC-MUTEX",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CONC-TRANSACTIONS",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "same",
+      "divergence_ids": [
+        "PHE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "CONC-PRIORITY-POOL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "host-scheduler-dependent",
+      "pt_mtt_class": "host-scheduler-dependent",
+      "divergence_ids": [
+        "MTT-HE-CO1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "IO-FILE-WRITE",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-A"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "IO-FILE-SEEK",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-B"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "IO-RESET-RNG",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-C"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "IO-PRAGMA-VALIDATE",
+      "he_pt_class": "host-dependent",
+      "he_mtt_class": "same",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "HE\u00a7E.9.2-M"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MORK-EXEC",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mork-form-only",
+      "pt_mtt_class": "mork-form-only",
+      "divergence_ids": [
+        "MTT-HE-010",
+        "MTT-PT-007"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MORK-COALG",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mork-form-only",
+      "pt_mtt_class": "mork-form-only",
+      "divergence_ids": [
+        "MTT-HE-011"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MORK-LOOKUP",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mork-form-only",
+      "pt_mtt_class": "mork-form-only",
+      "divergence_ids": [
+        "MTT-HE-012"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MORK-RULIFY",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "mork-form-only",
+      "pt_mtt_class": "mork-form-only",
+      "divergence_ids": [
+        "MTT-HE-013"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "MORK-MM2-QUERY",
+      "he_pt_class": "feature-gated",
+      "he_mtt_class": "mettatron-semantic-extension",
+      "pt_mtt_class": "host-dependent (MORK-vs-WAM)",
+      "divergence_ids": [
+        "n/a"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "RHO-RSPACE-EVENTS",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "rholang-only",
+      "pt_mtt_class": "rholang-only",
+      "divergence_ids": [
+        "MTT-HE-021",
+        "MTT-PT-011"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "RHO-COMPILE-SAFE",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "rholang-only",
+      "pt_mtt_class": "rholang-only",
+      "divergence_ids": [
+        "MTT-RH-CS1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "RHO-ELIST-ROUNDTRIP",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "rholang-only",
+      "pt_mtt_class": "rholang-only",
+      "divergence_ids": [
+        "MTT-RH-EL1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "RHO-MTTS-MTTL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "rholang-only",
+      "pt_mtt_class": "rholang-only",
+      "divergence_ids": [
+        "MTT-RH-MM1"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-EXT3-PARTIAL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "tier-divergent",
+      "divergence_ids": [
+        "MTT-TI-001"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-EXT5-PARTIAL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "tier-divergent",
+      "divergence_ids": [
+        "MTT-TI-002"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-EXT6-PARTIAL",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "tier-divergent",
+      "divergence_ids": [
+        "MTT-TI-003"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-MORK-LOWER",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "tier-divergent",
+      "divergence_ids": [
+        "MTT-TI-004"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-NAA-BOX",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "same (representation only)",
+      "divergence_ids": [
+        "MTT-TI-005"
+      ],
+      "harness_class": {}
+    },
+    {
+      "concept_id": "TIER-MEMO-VARIES",
+      "he_pt_class": "n/a",
+      "he_mtt_class": "n/a",
+      "pt_mtt_class": "host-dependent",
+      "divergence_ids": [
+        "MTT-TI-006"
+      ],
+      "harness_class": {}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+description: "M11 MTT-PT-004: PT predicate-style types adopted (get-type returns metatype Symbol)"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["Symbol"]
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-PT-004

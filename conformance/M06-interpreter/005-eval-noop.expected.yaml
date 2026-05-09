@@ -1,0 +1,10 @@
+description: "M06 interpreter: eval of self-evaluating atoms"
+profile: kernel
+results:
+  - atoms: ["5"]
+  - atoms: ["abc"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

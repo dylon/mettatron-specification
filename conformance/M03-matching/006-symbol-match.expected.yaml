@@ -1,0 +1,10 @@
+description: "M03 matching: symbol equality required"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: []
+  - atoms: ["\"red color\""]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

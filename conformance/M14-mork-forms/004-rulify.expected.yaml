@@ -1,0 +1,10 @@
+description: "M14 MORK forms: rulify requires (, $p0) shape pattern"
+profile: full
+features: [mork]
+results:
+  - atoms: ["(Error rulify pattern must be a unary conjunction (, $p0) (foo $x))"]
+stdout: ""
+errors: []
+terminates: true
+classification: mork-form-only
+ledger_id: MTT-HE-013

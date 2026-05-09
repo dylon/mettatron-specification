@@ -1,0 +1,10 @@
+description: "M07 typing: type-check failure surfaces as BadType atom"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(Error (g \"string-not-a-number\") BadType)"]
+stdout: ""
+errors: []
+terminates: true
+classification: he-bug-bisim-divergence

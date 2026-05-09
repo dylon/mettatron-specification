@@ -1,0 +1,8 @@
+description: "M16 tier-consistency: comparison identical"
+profile: kernel
+results:
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

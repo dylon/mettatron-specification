@@ -1,0 +1,8 @@
+description: "M08 modules: get-modules introspection (host-dependent shape)"
+profile: kernel
+results:
+  - atoms: ["*"]
+stdout: ""
+errors: []
+terminates: true
+classification: host-dependent

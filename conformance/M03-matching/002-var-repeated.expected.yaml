@@ -1,0 +1,13 @@
+description: "M03 matching: repeated variable AND multi-rule firing — both Same and Diff fire on (eq 1 1) because no specificity filter (MTT-HE-018 reclassified `same`)"
+profile: kernel
+results:
+  - atoms: []                # rule 1 definition
+  - atoms: []                # rule 2 definition
+  - atoms: ["Same", "Diff"]  # both rules match (eq 1 1)
+  - atoms: ["Diff"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: same
+ledger_id: MTT-HE-018

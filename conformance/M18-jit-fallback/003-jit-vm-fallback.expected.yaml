@@ -1,0 +1,9 @@
+description: "M18 jit: complex pattern falls back to VM"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["15"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

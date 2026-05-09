@@ -1,0 +1,74 @@
+profile: he-compat
+description: |
+  MeTTaTron HE-compatibility profile. POST-REBASE (App I §I.10): this
+  is the **feature-gated** legacy profile, retained for users currently
+  relying on HE-aligned behavior. Requires --feature he-compat at
+  invocation. Restores Ext-3, Ext-6, type-fixpoint, HE 3/4-element error
+  shapes, bidirectional types, and Empty annihilation.
+spec_version: mettatron-spec-1.0.0-draft
+canonical: false   # HE-compat is feature-gated, not canonical
+required_invocation_flags:
+  - --feature he-compat
+
+required_categories:
+  - M00-smoke
+  - M01-lexical
+  - M02-parsing
+  - M03-matching
+  - M04-spaces
+  - M05-kernel-semantics
+  - M06-interpreter
+  - M07-typing
+  - M08-modules
+  - M09a-stdlib-control
+  - M09b-stdlib-atom
+  - M09c-stdlib-arithmetic
+  - M09d-stdlib-comparison
+  - M09e-stdlib-logical
+  - M09f-stdlib-set
+  - M09g-stdlib-debug
+  - M09h-stdlib-strings
+  - M10-grounded-ffi
+  - M12-conformance-meta
+
+required_features: []
+optional_features:
+  - das
+  - fileio
+  - random
+  - json
+
+sub_profile: ST
+
+expected_failures:
+  # Ext-3 cases — Empty annihilation in arithmetic (HE raises errors).
+  # Post-rebase: Ext-3 is feature-gated under HE-compat; XFAILed against HE
+  # (which raises errors) and PASSED against MTT under --feature he-compat.
+  - test: M11-bisimilarity-he/003-ext3-plus-empty
+    reason: "Ext-3 only available in MeTTaTron under --feature he-compat"
+  # Ext-4 — unary -
+  - test: M11-bisimilarity-he/004-ext4-unary-neg
+    reason: "Ext-4 only available in MeTTaTron"
+  # Ext-5 — string lex compare
+  - test: M11-bisimilarity-he/005-ext5-string-cmp
+    reason: "Ext-5 only available in MeTTaTron"
+  # Ext-6 — Cartesian over nondet
+  - test: M11-bisimilarity-he/006-ext6-cartesian-arith
+    reason: "Ext-6 only available in MeTTaTron under --feature he-compat"
+  # Ext-7 — struct-unique-atom (PeTTa-compat shim)
+  - test: M11-bisimilarity-he/007-ext7-struct-unique
+    reason: "Ext-7 op (struct-unique-atom) is MeTTaTron-only"
+
+# Post-rebase additional pass requirements: tests that pass under
+# --feature he-compat but XFAIL on canonical petta-compat profile.
+post_rebase_he_compat_only:
+  - test: M11/017-type-fixpoint
+    note: "Type-fixpoint pass — post-rebase HE-compat-only"
+  - test: M11/014-reduce-shim
+    note: "reduce shim retained under HE-compat"
+  - test: M11/015-progn-shim
+    note: "progn shim retained under HE-compat"
+  - test: C-errors/3-element
+    note: "3-element Error shape retained under HE-compat"
+  - test: C-errors/4-element
+    note: "4-element Error shape retained under HE-compat"

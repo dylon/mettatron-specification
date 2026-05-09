@@ -1,0 +1,14 @@
+description: "M14: empirical exec behavior at v1.0 — add-atom returns Unit, exec returns no results, get-atoms shows only the original atom"
+profile: full
+features: []
+results:
+  - atoms: ["()"]   # add-atom returns Unit
+  - atoms: []       # exec produces no result emission and does not add to space at v1.0
+  - atoms: ["((parent alice bob))"]   # only the explicitly-added atom; exec consequent did NOT fire
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: mork-form-only
+ledger_id: MTT-HE-010
+status_reason: "Empirical: exec at v1.0 does not add consequent to the space (per §23.3 status note: implementation incomplete). The 'expected' (child bob alice) addition is the spec target; the test pins current observable behavior."

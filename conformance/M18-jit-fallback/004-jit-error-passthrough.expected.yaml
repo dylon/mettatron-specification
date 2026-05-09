@@ -1,0 +1,8 @@
+description: "M18 jit: error propagation through JIT"
+profile: kernel
+results:
+  - atoms: ["(Error (/ 1 0) Division-by-zero)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

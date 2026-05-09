@@ -1,0 +1,22 @@
+description: "Classification canary: `host-scheduler-dependent` (§10.2) — hyperpose worker order varies per run"
+profile: full
+features: [tier-2-jit]
+results:
+  - atoms: ["(hyperpose (1 2 3))"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: host-scheduler-dependent
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: host-scheduler-dependent}
+petta_observation:
+  results: [["1", "2", "3"]]
+  stdout: "1\n2\n3\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: thread, scope: scheduler, target: hyperpose, payload: worker-fanout}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

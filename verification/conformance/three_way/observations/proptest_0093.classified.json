@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0093",
+  "program": "! ()\n$x\n'(('2 ((&kb 2 get-atoms False) (1 rulify)) $y) _ True ())\n$x\n('$x (((1) $z (ys \"\\n\" remove-atom)) '($z) (($z True \"hello\" f) 10 ($n _ _ +) ())) -1 \"hello\")\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

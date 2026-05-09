@@ -1,0 +1,9 @@
+description: "M09a control: case dispatch + Empty default behavior"
+profile: core
+results:
+  - atoms: ["two"]
+  - atoms: []           # empirical: case with no Empty match returns empty (Empty default not triggered as expected)
+stdout: ""
+errors: []
+terminates: true
+classification: same

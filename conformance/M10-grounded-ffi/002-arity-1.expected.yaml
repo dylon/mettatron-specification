@@ -1,0 +1,8 @@
+description: "M10 grounded-ffi: car-atom (arity 1)"
+profile: kernel
+results:
+  - atoms: ["1"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

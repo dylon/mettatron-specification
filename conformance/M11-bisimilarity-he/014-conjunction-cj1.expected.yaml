@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-CJ1: Conjunction (, _ _) is the canonical comma-form"
+profile: core
+results:
+  - atoms: ["(, 1 2)"]
+  - atoms: ["(, foo bar baz)"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+ledger_id: MTT-HE-CJ1

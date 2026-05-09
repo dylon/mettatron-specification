@@ -1,0 +1,29 @@
+profile: kernel
+description: |
+  MeTTaTron Kernel profile. Covers parser, atom model, matching, spaces,
+  kernel SECK semantics, type system, runner, and module system. The
+  Ext-1..Ext-7 extensions are tested ONLY at their pinning category M11.
+spec_version: mettatron-spec-1.0.0-draft
+
+required_categories:
+  - M00-smoke
+  - M01-lexical
+  - M02-parsing
+  - M03-matching
+  - M04-spaces
+  - M05-kernel-semantics
+  - M06-interpreter
+  - M07-typing
+  - M09a-stdlib-control     # control flow only at kernel level
+
+required_features: []
+optional_features:
+  - mork
+  - rholang
+  - tier-2-jit
+  - memo
+  - git-import
+
+sub_profile: ST
+
+expected_failures: []

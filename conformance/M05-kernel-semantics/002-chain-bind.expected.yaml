@@ -1,0 +1,9 @@
+description: "M05 kernel: chain expr binds value to variable, evaluates body"
+profile: kernel
+results:
+  - atoms: ["30"]
+  - atoms: ["5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,10 @@
+description: "M11 MTT-RH-CS1: channel-store rspace placeholder (no rho events when bridge offline)"
+profile: full
+features: [rholang]
+results:
+  - atoms: ["1"]
+stdout: ""
+errors: []
+terminates: true
+classification: rholang-only
+ledger_id: MTT-RH-CS1

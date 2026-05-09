@@ -1,0 +1,8 @@
+description: "M02 parsing: deeper nesting (depth 6)"
+profile: kernel
+results:
+  - atoms: ["6"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

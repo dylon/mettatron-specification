@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0060",
+  "program": "$n\n! (((0 $x (\"hello\")) ((lookup $n zs) ($y % &ctx)) -100) $n)\n! (0 True (($x 10 (ys coalg True $y) (and :< _)) '((True True :< <))) (9223372036854775807))\n((() ((&ctx not) '&self) False) True True \"\\t\")\n(2 () (10000000000.0 '-1.5e+200 '() &kb))\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

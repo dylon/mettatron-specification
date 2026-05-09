@@ -1,0 +1,10 @@
+description: "M02 parsing: nested expressions, deep parenthesization (extra parens preserved as nested expressions)"
+profile: kernel
+results:
+  - atoms: ["15"]
+  - atoms: ["13"]
+  - atoms: ["(((3)))"]   # extra parens preserved; inner expression still reduces
+stdout: ""
+errors: []
+terminates: true
+classification: same

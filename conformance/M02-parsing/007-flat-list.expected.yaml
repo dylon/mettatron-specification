@@ -1,0 +1,8 @@
+description: "M02 parsing: flat tuple parse"
+profile: kernel
+results:
+  - atoms: ["(1 2 3 4)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

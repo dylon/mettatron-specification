@@ -1,0 +1,8 @@
+description: "M05 kernel: superpose flattens to multi-set"
+profile: kernel
+results:
+  - atoms: ["(1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

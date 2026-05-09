@@ -1,0 +1,8 @@
+description: "M13 concurrency: parallel pure ops are deterministic"
+profile: kernel
+results:
+  - atoms: ["12"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

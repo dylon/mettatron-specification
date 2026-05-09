@@ -1,0 +1,7 @@
+description: "M12 conformance-meta: empty program is no-op"
+profile: kernel
+results: []
+stdout: ""
+errors: []
+terminates: true
+classification: same

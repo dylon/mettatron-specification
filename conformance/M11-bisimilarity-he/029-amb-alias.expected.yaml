@@ -1,0 +1,11 @@
+description: "M11 MTT-HE-015: amb empirically passes its tuple through (does NOT unfold like superpose at v1.0)"
+profile: core
+results:
+  - atoms: ["(red green blue)"]    # empirical: amb does not unfold; B-symbols.md alias claim is aspirational
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+ledger_id: MTT-HE-015
+status: divergent-from-spec
+status_reason: "App B claims amb is an alias of superpose; the binary at v1.0 does not unfold the tuple. Recorded for App I follow-up."

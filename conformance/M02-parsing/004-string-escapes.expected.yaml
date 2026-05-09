@@ -1,0 +1,10 @@
+description: "M02 parsing: string escape sequences \\n, \\t, \\\" interpreted at parse time"
+profile: kernel
+results:
+  - atoms: ["\"line1\nline2\""]
+  - atoms: ["\"tab\there\""]
+  - atoms: ["\"quote\"inside\""]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M15 rholang: program with no rho ops"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

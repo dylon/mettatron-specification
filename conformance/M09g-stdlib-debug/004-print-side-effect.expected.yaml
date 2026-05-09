@@ -1,0 +1,8 @@
+description: "M09g debug: println! returns unit"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

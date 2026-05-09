@@ -1,0 +1,20 @@
+description: "PT control: superpose static empty list — translation-time error per spec/04.4. MTT silently empty; PT errors with syntax_error(failed to process form)."
+profile: core
+results:
+  - atoms: []
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: feature-gated}
+petta_observation:
+  results: []
+  stdout: ""
+  stderr: "Syntax error: failed to process form: parsed(runnable,(superpose ()),[superpose,[]])\n"
+  exit_code: 2
+  timed_out: false
+  exceptions: ["error(syntax_error(failed_to_process_form),translator)"]
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

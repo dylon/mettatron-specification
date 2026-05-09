@@ -1,0 +1,8 @@
+description: "M02 parsing: empty parenthesized expression"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

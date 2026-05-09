@@ -1,0 +1,23 @@
+description: "PT translator: prog1 — first-eval-as-result. MTT does NOT recognise prog1 (returns literal); PT returns 1."
+profile: core
+results:
+  - atoms: ["(prog1 1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: [["1"]]
+  stdout: "1\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT does not recognise `prog1` (no kernel form, no rule); PT translates to first-eval-as-result. Documented divergence."

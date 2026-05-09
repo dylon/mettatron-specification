@@ -1,0 +1,11 @@
+description: "Classification canary: `host-dependent` (§10.2) — placeholder host-dependent canary (real host-dep fixtures live under 5xx-effects/ in Phase 3)"
+profile: core
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: host-dependent
+post_rebase_classification: {he_mtt: host-dependent, pt_mtt: host-dependent}
+petta_observation: {results: [["3"]], stdout: "3\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}
+status_reason: "Canary covers the class declaration; behavior-level host-dependent fixtures live under 5xx-effects/ (Phase 3)."

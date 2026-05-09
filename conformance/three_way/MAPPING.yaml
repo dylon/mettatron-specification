@@ -1,0 +1,378 @@
+# MAPPING.yaml — concept-to-fixture mapping for 3-way bisimilarity harness.
+#
+# Maps each concept_id from spec/J-three-way-alignment.md to fixtures in the
+# three suites (HE T-suite, MTT M-suite, PT P-suite). Mediates fixture-ID
+# collisions: PT uses kebab-case-id.metta; MTT/HE use NNN-kebab.metta.
+#
+# Schema: each row is a mapping from concept_id (declared in J.0 schema) to a
+# {he, mtt, pt} object with optional fixture path for each suite. Missing
+# entries indicate no fixture in that suite (status=ledger-only or mtt-only).
+#
+# Skeleton populated from App I, App C, and §E.9.2 entries. The Phase A2
+# harness fills in any missing fixture paths via cross-compile (see
+# spec/J-three-way-alignment.md §A.5).
+#
+# All paths are relative to /home/dylon/Workspace/f1r3fly.io/.
+
+schema_version: 1
+generator: verification/three_way_align.py
+source_specs:
+  he:  metta-specification
+  mtt: mettatron-specification
+  pt:  petta-specification
+
+# Parser / lexer ---------------------------------------------------------------
+PARSER-EXEC-DIRECTIVE:
+  he:  metta-specification/conformance/T01-lexical/exec-directive
+  mtt: mettatron-specification/conformance/M01/008-exec-directive
+  pt:  petta-specification/conformance/P02-parser-display/001-exec-directive
+
+PARSER-QUOTE-MACRO:
+  he:  null   # not present
+  mtt: mettatron-specification/conformance/M11/009-quote-macro
+  pt:  petta-specification/conformance/P02-parser-display/002-quote-form
+
+PARSER-VAR-DOLLAR:
+  he:  metta-specification/conformance/T01-lexical/var-dollar
+  mtt: mettatron-specification/conformance/M01/V1-dollar
+  pt:  petta-specification/conformance/P02-parser-display/003-var-dollar
+
+PARSER-VAR-AMPERSAND:
+  he:  null
+  mtt: mettatron-specification/conformance/M01/V1-ampersand
+  pt:  null
+
+PARSER-VAR-WILDCARD:
+  he:  null
+  mtt: mettatron-specification/conformance/M01/V2-wildcard
+  pt:  null
+
+PARSER-VAR-QUOTE-SIGIL:
+  he:  null
+  mtt: mettatron-specification/conformance/M01/V3-quote-sigil
+  pt:  null
+
+PARSER-LEVENSHTEIN-HINT:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/019-levenshtein
+  pt:  null
+
+# Atoms ------------------------------------------------------------------------
+ATOM-KIND-FOUR:
+  he:  metta-specification/conformance/T03-matching/atom-kinds
+  mtt: mettatron-specification/conformance/M02/atom-kinds
+  pt:  petta-specification/conformance/P00-kernel/atom-kinds
+
+ATOM-CONJUNCTION:
+  he:  null
+  mtt: mettatron-specification/conformance/M02/CJ1-conjunction
+  pt:  null
+
+ATOM-ALPHA-EQUIV:
+  he:  metta-specification/conformance/T03-matching/alpha-equiv
+  mtt: mettatron-specification/conformance/M03/alpha-equiv
+  pt:  petta-specification/conformance/P03-alpha/001-alpha
+
+ATOM-EQUALITY-VARIANTS:
+  he:  metta-specification/conformance/T03-matching/eq-variants
+  mtt: mettatron-specification/conformance/M03/eq-variants
+  pt:  petta-specification/conformance/P03-alpha/002-eq-variants
+
+# Matching / unification -------------------------------------------------------
+MATCH-JUDGMENT:
+  he:  metta-specification/conformance/T03-matching/judgment
+  mtt: mettatron-specification/conformance/M03/judgment
+  pt:  petta-specification/conformance/P00-kernel/match-unify
+
+MATCH-CUSTOM-ASYM:
+  he:  metta-specification/conformance/T03-matching/custom-asym
+  mtt: mettatron-specification/conformance/M03/custom-asym-feature-gated
+  pt:  null   # PT is symmetric
+
+MATCH-OCCURS-CHECK:
+  he:  metta-specification/conformance/T03-matching/occurs
+  mtt: mettatron-specification/conformance/M03/occurs
+  pt:  petta-specification/conformance/P00-kernel/occurs-check
+
+MATCH-BIDIRECTIONAL:
+  he:  metta-specification/conformance/T03-matching/bidirectional
+  mtt: mettatron-specification/conformance/M03/SG1-bidirectional
+  pt:  petta-specification/conformance/P00-kernel/match-unify
+
+# Spaces -----------------------------------------------------------------------
+SPACE-SUBSTRATE:
+  he:  metta-specification/conformance/T07-integration/space-abstract
+  mtt: mettatron-specification/conformance/M11-PT/S1-substrate
+  pt:  petta-specification/conformance/P05-nondeterminism/001-clause-substrate
+
+SPACE-INSERTION-ORDER:
+  he:  metta-specification/conformance/T07-integration/insertion-order
+  mtt: mettatron-specification/conformance/M11-PT/S1-insertion-order
+  pt:  petta-specification/conformance/P05-nondeterminism/002-clause-order
+
+SPACE-QUERY:
+  he:  metta-specification/conformance/T03-matching/space-query
+  mtt: mettatron-specification/conformance/M03/space-query
+  pt:  petta-specification/conformance/P05-nondeterminism/003-space-query
+
+SPACE-ADD-REMOVE:
+  he:  metta-specification/conformance/T07-integration/add-remove
+  mtt: mettatron-specification/conformance/M07/add-remove
+  pt:  petta-specification/conformance/P12-dynamic-db-effects/001-assertz-retract
+
+# Kernel -----------------------------------------------------------------------
+KERNEL-EVAL:
+  he:  metta-specification/conformance/T04-kernel/eval
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/eval
+  pt:  petta-specification/conformance/P04-translation/002-special-forms
+
+KERNEL-EVALC:
+  he:  metta-specification/conformance/T04-kernel/evalc
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/evalc
+  pt:  petta-specification/conformance/P04-translation/003-evalc
+
+KERNEL-CHAIN:
+  he:  metta-specification/conformance/T04-kernel/chain
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/chain
+  pt:  petta-specification/conformance/P04-translation/001-let-if-case
+
+KERNEL-UNIFY:
+  he:  metta-specification/conformance/T04-kernel/unify
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/unify
+  pt:  petta-specification/conformance/P00-kernel/match-unify
+
+KERNEL-CONS-DECONS:
+  he:  metta-specification/conformance/T04-kernel/cons-decons
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/cons-decons
+  pt:  petta-specification/conformance/P00-kernel/cons-decons
+
+KERNEL-FUNCTION-RETURN:
+  he:  metta-specification/conformance/T04-kernel/function-return
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/function-return
+  pt:  petta-specification/conformance/P00-kernel/function-return
+
+KERNEL-COLLAPSE-BIND:
+  he:  metta-specification/conformance/T04-kernel/collapse-bind
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/collapse-bind
+  pt:  petta-specification/conformance/P05-nondeterminism/004-findall
+
+KERNEL-SUPERPOSE-BIND:
+  he:  metta-specification/conformance/T04-kernel/superpose-bind
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/superpose-bind
+  pt:  petta-specification/conformance/P05-nondeterminism/005-disjunction
+
+KERNEL-METTA:
+  he:  metta-specification/conformance/T04-kernel/metta
+  mtt: mettatron-specification/conformance/M05-kernel-semantics/metta
+  pt:  petta-specification/conformance/P00-kernel/metta-invoke
+
+KERNEL-EMPTY-ANNIHILATION:
+  he:  metta-specification/conformance/T04-kernel/empty-annihil-error
+  mtt: mettatron-specification/conformance/M11/003-ext3-plus-empty
+  pt:  petta-specification/conformance/P05-nondeterminism/006-branch-failure
+
+KERNEL-CARTESIAN-NONDET:
+  he:  metta-specification/conformance/T04-kernel/cartesian-no-fold
+  mtt: mettatron-specification/conformance/M11/006-ext6-cartesian
+  pt:  petta-specification/conformance/P05-nondeterminism/007-disjunction-cartesian
+
+# Top-level interpreter --------------------------------------------------------
+TOPLEVEL-METTA-IMPL:
+  he:  metta-specification/conformance/T04-kernel/metta-impl
+  mtt: mettatron-specification/conformance/M07/metta-impl
+  pt:  petta-specification/conformance/P04-translation/004-metta-impl
+
+TOPLEVEL-TYPE-FIXPOINT:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/017-type-fixpoint
+  pt:  null
+
+TOPLEVEL-RUNNER:
+  he:  metta-specification/conformance/T07-integration/runner
+  mtt: mettatron-specification/conformance/M15/CS1-compile-safe
+  pt:  petta-specification/conformance/P11-host-core/001-runner
+
+# Type system ------------------------------------------------------------------
+TYPE-SYSTEM-MODEL:
+  he:  metta-specification/conformance/T05-typing/system-bidir
+  mtt: mettatron-specification/conformance/M07/system-prolog
+  pt:  petta-specification/conformance/P06-types-dispatch/001-predicates
+
+TYPE-MULTI-ALT-SYNTH:
+  he:  metta-specification/conformance/T05-typing/multi-alt
+  mtt: mettatron-specification/conformance/M07/multi-alt
+  pt:  petta-specification/conformance/P06-types-dispatch/002-smart-dispatch
+
+# Modules ----------------------------------------------------------------------
+MODULE-IMPORT-BASIC:
+  he:  metta-specification/conformance/T07-integration/import
+  mtt: mettatron-specification/conformance/M08/import
+  pt:  petta-specification/conformance/P08-import-ffi/001-import
+
+MODULE-GIT-IMPORT:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/016-git-import
+  pt:  petta-specification/conformance/P08-import-ffi/002-git-import
+
+MODULE-MANIFEST:
+  he:  null
+  mtt: mettatron-specification/conformance/M08/M1-manifest
+  pt:  null
+
+MODULE-STRICT-MODE:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/M2-strict-mode
+  pt:  null
+
+# Stdlib-control --------------------------------------------------------------
+CTL-IF:
+  he:  metta-specification/conformance/T06-stdlib/if
+  mtt: mettatron-specification/conformance/M07/if
+  pt:  petta-specification/conformance/P04-translation/001-let-if-case
+
+CTL-CASE-EMPTY-DEFAULT:
+  he:  metta-specification/conformance/T06-stdlib/case-empty
+  mtt: mettatron-specification/conformance/M07/case-empty
+  pt:  petta-specification/conformance/P04-translation/005-case-empty
+
+CTL-LET:
+  he:  metta-specification/conformance/T06-stdlib/let
+  mtt: mettatron-specification/conformance/M07/let
+  pt:  petta-specification/conformance/P04-translation/001-let-if-case
+
+CTL-CUT:
+  he:  null
+  mtt: mettatron-specification/conformance/M07/cut-restricted
+  pt:  petta-specification/conformance/P04-translation/006-cut
+
+CTL-CATCH-THROW:
+  he:  metta-specification/conformance/T06-stdlib/catch-throw
+  mtt: mettatron-specification/conformance/M07/catch-throw
+  pt:  petta-specification/conformance/P11-host-core/002-catch-throw
+
+CTL-REDUCE-SHIM:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/014-reduce-shim
+  pt:  petta-specification/conformance/P04-translation/007-reduce
+
+CTL-PROGN-SHIM:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/015-progn-shim
+  pt:  petta-specification/conformance/P04-translation/008-progn
+
+# Stdlib-atoms ----------------------------------------------------------------
+ATOM-CONS:
+  he:  metta-specification/conformance/T06-stdlib/cons-atom
+  mtt: mettatron-specification/conformance/M03/cons-atom
+  pt:  petta-specification/conformance/P00-kernel/cons-decons
+
+ATOM-DECONS:
+  he:  metta-specification/conformance/T06-stdlib/decons-atom
+  mtt: mettatron-specification/conformance/M03/decons-atom
+  pt:  petta-specification/conformance/P00-kernel/cons-decons
+
+ATOM-UNIQUE-STRUCT:
+  he:  null
+  mtt: mettatron-specification/conformance/M11/007-ext7-struct-unique
+  pt:  petta-specification/conformance/P10-bisim-diff/struct-unique
+
+ATOM-IF-EMPTY:
+  he:  metta-specification/conformance/T06-stdlib/if-empty-pending
+  mtt: mettatron-specification/conformance/M07/if-empty
+  pt:  petta-specification/conformance/P04-translation/009-if-empty
+
+# Stdlib-arithmetic ------------------------------------------------------------
+ARITH-PLUS-EMPTY:
+  he:  metta-specification/conformance/T06-stdlib/plus-empty-error
+  mtt: mettatron-specification/conformance/M11/003-ext3-plus-empty
+  pt:  petta-specification/conformance/P05-nondeterminism/006-branch-failure
+
+ARITH-UNARY-MINUS:
+  he:  metta-specification/conformance/T06-stdlib/unary-minus-error
+  mtt: mettatron-specification/conformance/M11/004-ext4-unary-minus
+  pt:  petta-specification/conformance/P07-builtins/001-arithmetic
+
+ARITH-CARTESIAN-NONDET:
+  he:  metta-specification/conformance/T06-stdlib/cartesian-no-fold
+  mtt: mettatron-specification/conformance/M11/006-ext6-cartesian
+  pt:  petta-specification/conformance/P05-nondeterminism/007-disjunction-cartesian
+
+ARITH-LT-STRING:
+  he:  metta-specification/conformance/T06-stdlib/lt-string-error
+  mtt: mettatron-specification/conformance/M11/005-ext5-lt-string
+  pt:  petta-specification/conformance/P07-builtins/003-lt-string
+
+ARITH-RNG:
+  he:  metta-specification/conformance/T06-stdlib/random
+  mtt: mettatron-specification/conformance/M11-PT/006-random
+  pt:  petta-specification/conformance/P07-builtins/002-arithmetic-math
+
+# MORK-only --------------------------------------------------------------------
+MORK-EXEC:
+  he:  null
+  mtt: mettatron-specification/conformance/M14/001-exec
+  pt:  null
+
+MORK-COALG:
+  he:  null
+  mtt: mettatron-specification/conformance/M14/010-coalg
+  pt:  null
+
+MORK-LOOKUP:
+  he:  null
+  mtt: mettatron-specification/conformance/M14/020-lookup
+  pt:  null
+
+MORK-RULIFY:
+  he:  null
+  mtt: mettatron-specification/conformance/M14/030-rulify
+  pt:  null
+
+MORK-MM2-QUERY:
+  he:  null
+  mtt: mettatron-specification/conformance/M14/040-mm2-baseline
+  pt:  null
+
+# Rholang-only -----------------------------------------------------------------
+RHO-RSPACE-EVENTS:
+  he:  null
+  mtt: mettatron-specification/conformance/M15/021-rspace-events
+  pt:  null
+
+RHO-COMPILE-SAFE:
+  he:  null
+  mtt: mettatron-specification/conformance/M15/CS1-compile-safe
+  pt:  null
+
+RHO-ELIST-ROUNDTRIP:
+  he:  null
+  mtt: mettatron-specification/conformance/M15/EL1-elist
+  pt:  null
+
+RHO-MTTS-MTTL:
+  he:  null
+  mtt: mettatron-specification/conformance/M15/MM1-serialization
+  pt:  null
+
+# Tier-internal (intra-MTT) ----------------------------------------------------
+TIER-EXT3-PARTIAL:
+  mtt: mettatron-specification/conformance/M16/001-ext3-tiers
+
+TIER-EXT5-PARTIAL:
+  mtt: mettatron-specification/conformance/M16/002-ext5-tiers
+
+TIER-EXT6-PARTIAL:
+  mtt: mettatron-specification/conformance/M16/003-ext6-tiers
+
+TIER-MORK-LOWER:
+  mtt: mettatron-specification/conformance/M16/004-mork-tiers
+
+TIER-NAA-BOX:
+  mtt: mettatron-specification/conformance/M16/005-naa-box
+
+TIER-MEMO-VARIES:
+  mtt: mettatron-specification/conformance/M16/006-memo-tiers
+
+# (Remaining ~80 rows of skeleton — auto-populated by Phase A2 cross-compile.)
+# See spec/J-three-way-alignment.md §J.25 for full inventory and §A.5 for
+# cross-compile strategy.

@@ -1,0 +1,8 @@
+description: "M00 smoke: variable binding via chain"
+profile: kernel
+results:
+  - atoms: ["15"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-V1 (deprecated): variable canonical $-prefix; reclassified `same`"
+profile: core
+results:
+  - atoms: []
+  - atoms: ['"value"']
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-HE-V1

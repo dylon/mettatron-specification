@@ -1,0 +1,5 @@
+; M05 kernel: collapse-bind (multi-result accumulation)
+(= (xs) 1)
+(= (xs) 2)
+(= (xs) 3)
+!(collapse (xs))

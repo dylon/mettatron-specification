@@ -1,0 +1,9 @@
+description: "M04 spaces: add and query a space"
+profile: kernel
+results:
+  - atoms: ["()"
+  - atoms: ["1"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

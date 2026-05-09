@@ -1,0 +1,8 @@
+description: "M09g debug: trace returns its argument"
+profile: kernel
+results:
+  - atoms: ["42"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

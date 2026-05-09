@@ -1,0 +1,23 @@
+description: "Ext-6: Cartesian product over rule-defined non-deterministic args"
+profile: core
+features: []
+results:
+  - atoms: ["11", "12"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: feature-gated   # HE-aligned arity-error retained behind --feature he-compat
+  pt_mtt: same            # PT-canonical does Cartesian fan-out via SLD branching
+ledger_id: MTT-HE-006
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: xfail
+  jit2: xfail
+he_observation:
+  results: []
+  errors:
+    - "(Error (+ (xs) 10) IncorrectArgument)"

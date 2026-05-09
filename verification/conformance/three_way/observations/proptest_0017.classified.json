@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0017",
+  "program": "! True\n! (False -1.5e+200 5)\n! '100\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

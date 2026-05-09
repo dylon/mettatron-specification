@@ -1,0 +1,9 @@
+description: "M11 MTT-PT-001: branch failure via no-rule lookup (post-rebase canonical: empty result line)"
+profile: core
+results:
+  - atoms: ["(undefined-symbol)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-PT-001

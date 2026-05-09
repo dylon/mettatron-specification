@@ -1,0 +1,20 @@
+description: "Ext-3: arithmetic with (empty) annihilates branch (returns no results)"
+profile: core
+features: []
+results: []   # zero results - branch annihilated per Ext-3
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: feature-gated   # HE-aligned IncorrectArgument retained behind --feature he-compat
+  pt_mtt: same            # PT-canonical adopts branch-failure semantics
+ledger_id: MTT-HE-003
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: xfail   # T2/T3 bail-to-T1 on Ext-3; transparent per R.5
+  jit2: xfail
+he_observation:
+  errors:
+    - "(Error (+ (empty) 10) IncorrectArgument)"

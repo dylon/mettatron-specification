@@ -1,0 +1,9 @@
+description: "M08 modules: function defined in current module is callable"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: ["\"hello\""]
+stdout: ""
+errors: []
+terminates: true
+classification: same

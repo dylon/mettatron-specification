@@ -1,0 +1,24 @@
+description: "PT translator: forall — Prolog forall/2. MTT unfolds (superpose ...) but does NOT recognise forall (returns the list); PT errors on $x instantiation."
+profile: core
+results:
+  - atoms: ["1", "2", "3"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: []
+  stdout: ""
+  stderr: "ERROR: >/2: Arguments are not sufficiently instantiated\n"
+  exit_code: 2
+  timed_out: false
+  exceptions: ["error(instantiation_error,>/2)"]
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT treats forall as user atom and superpose unfolds normally; PT translates forall to Prolog forall/2 which then errors because $x is unbound at predicate-eval time. The fixture's $x scoping is intentionally PeTTa-style; MTT doesn't mind because no lookup happens."

@@ -1,0 +1,10 @@
+description: "M01 lexical: pattern variable sigil $ retained in result"
+profile: kernel
+results:
+  - atoms: ["$x"]
+  - atoms: ["$variable"]
+  - atoms: ["$_42"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M10 grounded-ffi: cons-atom (arity 2)"
+profile: kernel
+results:
+  - atoms: ["(0 1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

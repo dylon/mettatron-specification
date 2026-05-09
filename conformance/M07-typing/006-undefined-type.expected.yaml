@@ -1,0 +1,8 @@
+description: "M07 typing: get-type on undefined symbol"
+profile: kernel
+results:
+  - atoms: ["%Undefined%"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

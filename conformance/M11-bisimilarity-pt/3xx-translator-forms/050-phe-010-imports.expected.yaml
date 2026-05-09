@@ -1,0 +1,12 @@
+description: "PHE-010 (Imports): catch-and-fail on missing module; both impls error with host-dependent path"
+profile: core
+results:
+  - atoms: ["<host-dependent error message>"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+post_rebase_classification: {he_mtt: feature-gated, pt_mtt: feature-gated}
+ledger_id: PHE-010
+status: host-dependent
+petta_observation: {results: ["<host-dependent error message>"], stdout: "", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

@@ -1,0 +1,10 @@
+description: "M00 smoke: rule definition + call (rule definitions emit empty result line)"
+profile: kernel
+results:
+  - atoms: []      # rule definition (= ...) produces no observable result
+  - atoms: ["14"]
+  - atoms: ["0"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

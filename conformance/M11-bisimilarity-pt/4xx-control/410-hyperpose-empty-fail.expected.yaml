@@ -1,0 +1,10 @@
+description: "PT control: hyperpose static empty list fails normally (no result line). MTT wraps."
+profile: full
+results:
+  - atoms: ["(hyperpose ())"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: feature-gated}
+petta_observation: {results: [[]], stdout: "", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

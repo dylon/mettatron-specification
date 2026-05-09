@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0022",
+  "program": "! True\n((10000000000.0 5 False) (() -1.5e+200 ((- if case) 1e-300 (bar ->)) 0) ($y \"\\n\"))\n! '('(-1 (False)) (($z (/ Empty %) -1)))\n! ($n (1e-300 ((zs > 2) 2) -1 \"a\\nb\"))\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

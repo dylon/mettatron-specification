@@ -1,0 +1,9 @@
+description: "M09b atom: size-atom and index-atom"
+profile: core
+results:
+  - atoms: ["4"]
+  - atoms: ["c"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

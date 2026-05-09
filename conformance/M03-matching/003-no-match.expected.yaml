@@ -1,0 +1,9 @@
+description: "M03 matching: no rule matches → unevaluated atom returned"
+profile: kernel
+results:
+  - atoms: []                # rule definition
+  - atoms: ["(foo 2)"]       # no rule matches; literal form returned
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M09d comparison: == on different types"
+profile: kernel
+results:
+  - atoms: ["False"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

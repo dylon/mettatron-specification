@@ -1,0 +1,11 @@
+description: "PHE-006 (chain/let): nested let observation agrees"
+profile: core
+results:
+  - atoms: ["7"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: PHE-006
+petta_observation: {results: [["7"]], stdout: "7\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

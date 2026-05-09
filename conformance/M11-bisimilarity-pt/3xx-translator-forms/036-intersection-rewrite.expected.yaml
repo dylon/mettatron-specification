@@ -1,0 +1,21 @@
+description: "PT stream-rewrite: intersection over superposes. MTT returns first superpose only (no rewrite); PT computes intersection."
+profile: core
+results:
+  - atoms: ["1", "2", "3"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: [["2", "3"]]
+  stdout: "2\n3\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

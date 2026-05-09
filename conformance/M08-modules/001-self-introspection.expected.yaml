@@ -1,0 +1,8 @@
+description: "M08 modules: &self introspection returns the canonical self-space"
+profile: core
+results:
+  - atoms: ['(Space 0 "self")']
+stdout: ""
+errors: []
+terminates: true
+classification: same

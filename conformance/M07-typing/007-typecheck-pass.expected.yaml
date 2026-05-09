@@ -1,0 +1,10 @@
+description: "M07 typing: well-typed application reduces normally"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["6"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

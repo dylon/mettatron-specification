@@ -1,0 +1,13 @@
+description: "M00 smoke: boolean operators (and / or / not)"
+profile: kernel
+results:
+  - atoms: ["True"]
+  - atoms: ["False"]
+  - atoms: ["True"]
+  - atoms: ["False"]
+  - atoms: ["False"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

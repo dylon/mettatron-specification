@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-017: MORK exec form requires conjunction antecedent; tier-divergence covered separately"
+profile: core
+results:
+  - atoms: ["(Error exec antecedent must be a conjunction (,) (foo))"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+ledger_id: MTT-HE-017

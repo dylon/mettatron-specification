@@ -1,0 +1,21 @@
+description: "PT translator: foldall — SWI foldall/4. MTT unfolds superpose only (no foldall recognition); PT errors on $i instantiation."
+profile: core
+results:
+  - atoms: ["1", "2", "3"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: []
+  stdout: ""
+  stderr: "ERROR: is/2: Arguments are not sufficiently instantiated\n"
+  exit_code: 2
+  timed_out: false
+  exceptions: ["error(instantiation_error,is/2)"]
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

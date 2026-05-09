@@ -1,0 +1,10 @@
+description: "M11 MTT-PT-002: PT also requires $-sigil for variables (V1 reclassified `same`)"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["pattern-required"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-PT-002

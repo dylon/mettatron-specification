@@ -1,0 +1,21 @@
+description: "PHE-012 (Side effects): println! emits to stdout in both impls"
+profile: core
+results:
+  - atoms: ["()"]
+stdout: "side-effect\n"
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: PHE-012
+petta_observation:
+  results: [["true"]]
+  stdout: "side-effect\ntrue\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: stdout, scope: directive, target: stdout, payload: "side-effect"}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

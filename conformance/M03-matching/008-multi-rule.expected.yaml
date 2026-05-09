@@ -1,0 +1,11 @@
+description: "M03 matching: multiple rules with same head produce superpose"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: []
+  - atoms: []
+  - atoms: ["(1 2 3)"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

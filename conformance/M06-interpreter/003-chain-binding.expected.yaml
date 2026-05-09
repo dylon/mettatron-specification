@@ -1,0 +1,8 @@
+description: "M06 interpreter: chain binds intermediate eval result"
+profile: kernel
+results:
+  - atoms: ["50"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,23 @@
+description: "PT translator: call — direct Prolog goal emission. MTT returns (call 3) (does NOT evaluate inner); PT actually executes."
+profile: core
+results:
+  - atoms: ["(call 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: [["3"]]
+  stdout: "3\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT evaluates the inner argument (3), then wraps in (call _); PT translates `call` to a direct goal emission per spec/04.4."

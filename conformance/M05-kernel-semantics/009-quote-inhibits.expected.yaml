@@ -1,0 +1,8 @@
+description: "M05 kernel: quote inhibits reduction"
+profile: kernel
+results:
+  - atoms: ["(+ 1 2)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

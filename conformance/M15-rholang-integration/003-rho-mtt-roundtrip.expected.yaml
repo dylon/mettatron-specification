@@ -1,0 +1,8 @@
+description: "M15 rholang: pure MeTTa expr (no Rho)"
+profile: kernel
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

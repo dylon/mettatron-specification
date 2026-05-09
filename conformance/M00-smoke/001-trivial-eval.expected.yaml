@@ -1,0 +1,8 @@
+description: "M00 smoke: trivial arithmetic"
+profile: kernel
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

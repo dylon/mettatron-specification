@@ -1,0 +1,8 @@
+description: "M18 jit: mixed-type op falls back"
+profile: kernel
+results:
+  - atoms: ["3.5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

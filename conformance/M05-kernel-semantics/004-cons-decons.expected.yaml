@@ -1,0 +1,9 @@
+description: "M05 kernel: cons-atom prepends, decons-atom decomposes"
+profile: kernel
+results:
+  - atoms: ["(1 2 3)"]
+  - atoms: ["(1 (2 3))"]   # decons returns (head tail) shape
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,10 @@
+description: "M11 MTT-HE-V2: variable substitution baseline (variable in pattern binds and substitutes in body)"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["bar"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+ledger_id: MTT-HE-V2

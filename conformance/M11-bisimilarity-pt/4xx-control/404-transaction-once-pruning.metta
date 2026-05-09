@@ -1,0 +1,5 @@
+; Control: transaction prunes nondeterminism (PT-AUDIT-020 / spec/16.2)
+(= (xs) 1)
+(= (xs) 2)
+(= (xs) 3)
+!(transaction (xs))

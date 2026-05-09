@@ -1,0 +1,10 @@
+description: "M11 MTT-RH-MM1: MTTS/MTTL byte serialization (placeholder while host bridge is offline)"
+profile: full
+features: [rholang]
+results:
+  - atoms: ['"serialization-placeholder"']
+stdout: ""
+errors: []
+terminates: true
+classification: rholang-only
+ledger_id: MTT-RH-MM1

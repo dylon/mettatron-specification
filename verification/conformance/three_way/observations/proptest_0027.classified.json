@@ -1,0 +1,17 @@
+{
+  "test_id": "proptest/0027",
+  "program": "! (unify $x ($x) found notfound)\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": "MATCH-JUDGMENT",
+  "j_claim": {
+    "he_pt_class": "petta-semantic-difference",
+    "he_mtt_class": "mettatron-semantic-restriction (post-rebase)",
+    "pt_mtt_class": "same (post-rebase)"
+  },
+  "mismatch": null
+}

@@ -1,0 +1,12 @@
+description: "M03 matching: multiple rules fire non-deterministically"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["red", "green", "blue"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: same

@@ -1,0 +1,8 @@
+description: "M09c arithmetic: power (small)"
+profile: kernel
+results:
+  - atoms: ["16"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

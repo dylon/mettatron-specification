@@ -1,0 +1,14 @@
+description: "M04 spaces: explicit add-atom + get-atoms; remove-atom currently does NOT remove (alpha-equivalence vs syntactic-identity gap)"
+profile: kernel
+results:
+  - atoms: ["()"]                       # add-atom returns Unit
+  - atoms: ["()"]                       # add-atom returns Unit
+  - atoms: ["(foo 1)", "(foo 2)"]
+  - atoms: ["()"]                       # remove-atom returns Unit
+  - atoms: ["(foo 1)", "(foo 2)"]       # empirical: remove-atom did not remove (App I MTT-HE-008)
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: same
+ledger_id: MTT-HE-008

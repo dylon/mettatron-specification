@@ -1,0 +1,50 @@
+# Curated list of PeTTa translator forms for G_TRANS coverage gate.
+# Each form must appear in at least one fixture under
+#   conformance/M11-bisimilarity-pt/3xx-translator-forms/
+# Anchored to petta-specification/spec/04-translation-semantics.md §4.2 + §4.4.
+#
+# Format: one form name per line; lines starting with # are comments;
+# blank lines ignored.
+
+# §4.2 stream rewrites (5)
+trace!
+unique
+union
+intersection
+subtraction
+
+# §4.4 special forms (28; joint rows expanded to one entry per form)
+superpose
+collapse
+cut
+test
+once
+hyperpose
+with_mutex
+transaction
+progn
+prog1
+if
+case
+let
+chain
+let*
+sealed
+forall
+foldall
+foldl-atom
+map-atom
+filter-atom
+|->
+add-atom
+remove-atom
+match
+translatePredicate
+call
+reduce
+eval
+quote
+catch
+
+# §4.5 smart-dispatch fall-through (1; matches when no special form applies)
+smart-dispatch-fall-through

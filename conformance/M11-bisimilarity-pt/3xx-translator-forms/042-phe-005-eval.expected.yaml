@@ -1,0 +1,11 @@
+description: "PHE-005 (eval): observation agrees on result; mechanism differs"
+profile: core
+results:
+  - atoms: ["10"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: PHE-005
+petta_observation: {results: [["10"]], stdout: "10\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

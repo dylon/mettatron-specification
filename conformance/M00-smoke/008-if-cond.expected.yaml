@@ -1,0 +1,10 @@
+description: "M00 smoke: if conditional with True/False/computed-condition"
+profile: kernel
+results:
+  - atoms: ["1"]
+  - atoms: ["2"]
+  - atoms: ['"yes"']
+stdout: ""
+errors: []
+terminates: true
+classification: same

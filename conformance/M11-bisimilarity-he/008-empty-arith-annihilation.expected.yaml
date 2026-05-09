@@ -1,0 +1,14 @@
+description: "M11 Ext-3 amplifier: Empty branch annihilation in arithmetic — only the non-Empty branch survives"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["11"]   # only the (xs)=1 branch survives; (xs)=(empty) annihilates
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: same
+ledger_id: MTT-HE-003

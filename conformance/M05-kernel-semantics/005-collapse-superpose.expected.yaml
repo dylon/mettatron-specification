@@ -1,0 +1,12 @@
+description: "M05 kernel: collapse aggregates multi-rule results into a tuple"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["(1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: same

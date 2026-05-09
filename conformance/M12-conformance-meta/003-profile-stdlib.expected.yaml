@@ -1,0 +1,9 @@
+description: "M12 conformance-meta: stdlib symbols available"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["25"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

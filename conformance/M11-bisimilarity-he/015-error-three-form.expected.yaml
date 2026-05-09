@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-V4: Error 3-form HE-style accepted; canonicalised to (Error <code> <atom>) shape"
+profile: core
+results:
+  - atoms: ["(Error BadType something)"]   # empirical: canonicalised by reordering
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+ledger_id: MTT-HE-V4

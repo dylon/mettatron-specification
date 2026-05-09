@@ -1,0 +1,9 @@
+description: "M11 MTT-PT-005: error shape post-rebase (Error <description> <code>)"
+profile: core
+results:
+  - atoms: ["(Error Division by zero ArithmeticError)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+ledger_id: MTT-PT-005

@@ -1,0 +1,9 @@
+description: "M10 grounded FFI: + and - dispatched as grounded operations"
+profile: core
+results:
+  - atoms: ["300"]
+  - atoms: ["999"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

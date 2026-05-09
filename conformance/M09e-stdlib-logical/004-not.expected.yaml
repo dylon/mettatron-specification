@@ -1,0 +1,9 @@
+description: "M09e logical: not"
+profile: kernel
+results:
+  - atoms: ["False"
+  - atoms: ["True"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,11 @@
+description: "M08 modules: namespace-prefixed names resolve independently"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["16"]
+  - atoms: ["104"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

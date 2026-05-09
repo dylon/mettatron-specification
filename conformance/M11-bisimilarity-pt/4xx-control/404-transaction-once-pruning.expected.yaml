@@ -1,0 +1,14 @@
+description: "PT control: transaction prunes nondet (PT-AUDIT-020). MTT does not recognise transaction; PT prunes."
+profile: full
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["(transaction 1)", "(transaction 2)", "(transaction 3)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation: {results: [["1"]], stdout: "1\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

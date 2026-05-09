@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0100",
+  "program": "(((()) ((f)) $x) ())\n(5 ((-9223372036854775808) ($x -2.5) ((!= baz _ 10000000000.0) &self $x (-100 True 9223372036854775807 $z)) (\"\\t\" () (100 get-atoms Empty) ())) (9223372036854775807) (-9223372036854775808))\n$z\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

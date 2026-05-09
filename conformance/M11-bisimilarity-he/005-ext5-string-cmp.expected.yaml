@@ -1,0 +1,24 @@
+description: "Ext-5: string comparison via lex order"
+profile: core
+features: []
+results:
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: same            # PT (SWI lex compare) accepts string ordering
+ledger_id: MTT-HE-005
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: xfail
+  jit2: xfail
+he_observation:
+  errors:
+    - '(Error (< "abc" "abd") IncorrectArgument)'
+petta_observation:
+  results:
+    - atoms: ["True"]   # PeTTa via SWI accepts lex compare

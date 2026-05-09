@@ -1,0 +1,11 @@
+description: "PHE-004 (Registered symbols): PT returns Grounded for registered functions; MTT returns Symbol"
+profile: core
+results:
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: same, pt_mtt: feature-gated}
+ledger_id: PHE-004
+petta_observation: {results: [["Grounded"]], stdout: "Grounded\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

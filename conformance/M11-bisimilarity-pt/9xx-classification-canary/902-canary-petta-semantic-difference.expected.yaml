@@ -1,0 +1,10 @@
+description: "Classification canary: `petta-semantic-difference` (§10.2) — MTT keeps (quote _) wrapper; PT strips it"
+profile: core
+results:
+  - atoms: ["(quote (foo bar))"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation: {results: [["(foo bar)"]], stdout: "(foo bar)\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

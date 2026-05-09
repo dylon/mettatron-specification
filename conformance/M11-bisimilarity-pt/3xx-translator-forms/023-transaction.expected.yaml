@@ -1,0 +1,24 @@
+description: "PT translator: transaction — SWI transaction/1 (runs as once, PT-AUDIT-020). MTT does not recognise; PT prunes to first answer."
+profile: full
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(transaction 1)", "(transaction 2)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: [["1"]]
+  stdout: "1\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: dynamic-db, scope: transaction-aware, target: "&self", payload: commit}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "PeTTa's transaction prunes nondeterministic body answers (PT-AUDIT-020); MTT treats transaction as user atom and the multi-rule produces both wrapped results."

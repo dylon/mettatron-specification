@@ -1,0 +1,14 @@
+description: "M09h strings: comparison operators on strings (Ext-5 — string lex order)"
+profile: core
+results:
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: same
+ledger_id: MTT-HE-005

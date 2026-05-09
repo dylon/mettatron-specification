@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0031",
+  "program": "()\n; comment note\n! $y\n(0.0 (\"\\t\" '(&self \"\\t\" (bar $n : \"\\n\"))) ($y ((5 &ctx))))\n! ((_ ($z (== $y)) () $n) 10 -9223372036854775808 ())\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

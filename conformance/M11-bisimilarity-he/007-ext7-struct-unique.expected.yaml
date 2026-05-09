@@ -1,0 +1,19 @@
+description: "Ext-7: struct-unique-atom byte-identity dedup keeps alpha-equiv distinct entries"
+profile: core
+features: []
+results:
+  - atoms: ["(($x) ($y))"]   # both distinct under byte identity
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: same            # PT has the equivalent set-of-distinct-terms idiom
+ledger_id: MTT-HE-007
+he_observation:
+  errors:
+    - "(Error (struct-unique-atom ...) IncorrectArgument)"   # HE has no struct-unique-atom
+petta_observation:
+  results:
+    - atoms: ["(($x) ($y))"]   # PeTTa-compat: same as MeTTaTron

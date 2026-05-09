@@ -1,0 +1,12 @@
+description: "M00 smoke: arithmetic across +, -, *, /, %"
+profile: kernel
+results:
+  - atoms: ["30"]
+  - atoms: ["25"]
+  - atoms: ["42"]
+  - atoms: ["25"]
+  - atoms: ["2"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,24 @@
+description: "Classification canary: `he-compat-library-gap` (§10.2) — Ext-3 Empty annihilation; HE-compat retains it on MTT, PT requires lib_he.metta"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["11"]
+stdout: ""
+errors: []
+terminates: true
+classification: he-compat-library-gap
+post_rebase_classification: {he_mtt: feature-gated, pt_mtt: same}
+ledger_id: MTT-HE-003
+petta_observation:
+  results: [["11"]]
+  stdout: "11\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Both impls drop the (empty) branch; classification carried for canary purposes — `he-compat-library-gap` would activate when HE compares against PT and the difference depends on whether lib_he.metta is loaded."

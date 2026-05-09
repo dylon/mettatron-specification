@@ -1,0 +1,8 @@
+description: "M10 grounded-ffi: car-atom on non-list"
+profile: kernel
+results:
+  - atoms: ["(Error (car-atom 5) BadType)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

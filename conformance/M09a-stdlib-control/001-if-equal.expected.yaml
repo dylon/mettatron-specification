@@ -1,0 +1,9 @@
+description: "M09a control: if-equal"
+profile: core
+results:
+  - atoms: ["yes"]
+  - atoms: ["no"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

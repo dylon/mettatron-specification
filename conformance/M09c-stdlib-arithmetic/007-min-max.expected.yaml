@@ -1,0 +1,9 @@
+description: "M09c arithmetic: min and max"
+profile: kernel
+results:
+  - atoms: ["3"
+  - atoms: ["7"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,23 @@
+description: "PT translator: sealed — copy_term/4 isolation. MTT returns the unevaluated body; PT errors on instantiation (the body uses an unbound $x in arithmetic)."
+profile: core
+results:
+  - atoms: ["((+ $x 1))"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: []
+  stdout: ""
+  stderr: "ERROR: is/2: Arguments are not sufficiently instantiated\n"
+  exit_code: 2
+  timed_out: false
+  exceptions: ["error(instantiation_error,is/2)"]
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT does not evaluate `sealed` (treats as data form); PT actually copies+isolates and runs the body, which errors on the unbound $x. Documented divergence."

@@ -1,0 +1,10 @@
+description: "M17 memo: pure function memoization sound"
+profile: kernel
+results:
+  - atoms: [[]
+  - atoms: ["49"]
+  - atoms: ["49"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

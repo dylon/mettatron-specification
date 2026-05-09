@@ -1,0 +1,10 @@
+description: "M15 rholang: program with no Rholang ops produces no rho_events"
+profile: full
+features: [rholang]
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: rholang-only
+ledger_id: MTT-HE-021

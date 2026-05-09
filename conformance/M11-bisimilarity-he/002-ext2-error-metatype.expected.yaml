@@ -1,0 +1,18 @@
+description: "Ext-2: get-metatype of Error atom — XFAIL pending Ext-2 implementation"
+profile: core
+features: []
+results:
+  - atoms: ["Expression"]   # empirical: MeTTaTron currently returns Expression (HE behavior); Ext-2 spec target is "Error"
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: feature-gated
+ledger_id: MTT-HE-002
+status: xfail
+status_reason: "Ext-2 'Error' return is documented in MeTTaTron_specific.md but the regression test is deferred and empirical behavior matches HE (returns Expression). Spec target: Error. Implementation gap."
+he_observation:
+  results:
+    - atoms: ["Expression"]

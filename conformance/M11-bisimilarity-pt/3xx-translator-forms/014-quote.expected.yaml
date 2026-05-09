@@ -1,0 +1,24 @@
+description: "PT translator: quote — return arg as data. MTT keeps (quote _) wrapper; PT strips it."
+profile: core
+results:
+  - atoms: ["(quote (foo bar))"]
+  - atoms: ["(quote 42)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: [["(foo bar)"], ["42"]]
+  stdout: "(foo bar)\n42\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT does not recognise `quote` as a translator form (returns literal expression); PT strips the wrapper per spec/04.4. Documented divergence."

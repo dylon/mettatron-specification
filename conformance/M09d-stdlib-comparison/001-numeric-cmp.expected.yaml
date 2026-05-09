@@ -1,0 +1,12 @@
+description: "M09d comparison: numeric < > <= >= across Long and Float"
+profile: core
+results:
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0095",
+  "program": "! (((() (and False) 0.0 $y) (-9223372036854775808 (True get-atoms g $x))) (\"b\" 3.14) $z (2 0 True ((-0.0))))\n! (() (&self) $z)\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

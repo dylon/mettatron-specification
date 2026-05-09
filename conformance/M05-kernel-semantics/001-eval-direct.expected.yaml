@@ -1,0 +1,8 @@
+description: "M05 kernel: eval reduces an atom"
+profile: kernel
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

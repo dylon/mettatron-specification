@@ -1,0 +1,8 @@
+description: "M10 grounded-ffi: arity mismatch produces error"
+profile: kernel
+results:
+  - atoms: ["(Error (car-atom) IncorrectNumberOfArguments)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

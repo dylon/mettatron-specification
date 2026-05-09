@@ -1,0 +1,12 @@
+description: "PT control: Boolean or — capitalization differs (MTT True/False, PT true/false; text-cosmetic)"
+profile: core
+results:
+  - atoms: ["True"]
+  - atoms: ["False"]
+  - atoms: ["True"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+post_rebase_classification: {he_mtt: text-cosmetic, pt_mtt: text-cosmetic}
+petta_observation: {results: [["true"], ["false"], ["true"]], stdout: "true\nfalse\ntrue\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

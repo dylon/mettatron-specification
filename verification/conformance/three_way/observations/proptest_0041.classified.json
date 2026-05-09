@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0041",
+  "program": "! 100\n! 1.5\n! _\n! (((() (- %) \"b\") ($z (\"a\\nb\")) (&kb) $y) ((False \"\" True (exec lookup)) (-100 \"\\n\" (ys 5 <))) -100 (1e-300 _ False))\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

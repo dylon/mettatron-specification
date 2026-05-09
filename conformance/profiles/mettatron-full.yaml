@@ -1,0 +1,44 @@
+profile: full
+description: |
+  MeTTaTron Full profile. Core + concurrency + MORK forms + Rholang
+  integration + memo + JIT fallback. Requires all feature gates.
+spec_version: mettatron-spec-1.0.0-draft
+
+required_categories:
+  - M00-smoke
+  - M01-lexical
+  - M02-parsing
+  - M03-matching
+  - M04-spaces
+  - M05-kernel-semantics
+  - M06-interpreter
+  - M07-typing
+  - M08-modules
+  - M09a-stdlib-control
+  - M09b-stdlib-atom
+  - M09c-stdlib-arithmetic
+  - M09d-stdlib-comparison
+  - M09e-stdlib-logical
+  - M09f-stdlib-set
+  - M09g-stdlib-debug
+  - M09h-stdlib-strings
+  - M10-grounded-ffi
+  - M11-bisimilarity-he
+  - M12-conformance-meta
+  - M13-concurrency
+  - M14-mork-forms
+  - M15-rholang-integration
+  - M16-tier-consistency
+  - M17-memo
+  - M18-jit-fallback
+
+required_features:
+  - mork
+  - rholang
+  - tier-2-jit
+  - memo
+  - git-import
+
+sub_profile: MT-Shared
+
+expected_failures: []

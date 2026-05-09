@@ -1,0 +1,29 @@
+# Rocq build artifacts
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.lia.cache
+.nia.cache
+mechanization/.coqdeps.d
+mechanization/.coqdeps
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+verification/.venv/
+
+# Editor
+*.swp
+*~
+.vscode/
+.idea/
+
+# Conformance test scratch
+conformance/.results/
+conformance/.cache/
+verification/coverage-report.md
+verification/baseline-runs/

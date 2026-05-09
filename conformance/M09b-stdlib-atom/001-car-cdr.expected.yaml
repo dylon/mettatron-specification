@@ -1,0 +1,9 @@
+description: "M09b atom: car-atom returns head; cdr-atom returns tail"
+profile: core
+results:
+  - atoms: ["1"]
+  - atoms: ["(2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

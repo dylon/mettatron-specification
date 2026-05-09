@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0072",
+  "program": "; comment fixme\n! (False)\n! ()\n((() 2 (True '(True baz) (- if let*) _) (''$z () (_) True)) 10000000000.0)\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

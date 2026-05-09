@@ -1,0 +1,9 @@
+description: "M17 memo: side-effecting fns NOT memoized (host)"
+profile: kernel
+results:
+  - atoms: ["()"
+  - atoms: ["()"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

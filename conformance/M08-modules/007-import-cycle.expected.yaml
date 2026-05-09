@@ -1,0 +1,9 @@
+description: "M08 modules: recursive self-call terminates"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: ["\"done\""]
+stdout: ""
+errors: []
+terminates: true
+classification: same

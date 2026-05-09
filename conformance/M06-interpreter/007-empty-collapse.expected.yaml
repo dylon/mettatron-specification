@@ -1,0 +1,8 @@
+description: "M06 interpreter: collapse-bind over empty superpose"
+profile: kernel
+results:
+  - atoms: ["()"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

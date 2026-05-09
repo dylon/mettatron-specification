@@ -1,0 +1,9 @@
+description: "M17 memo: new-memo allocates a fresh handle (Memo N name)"
+profile: full
+features: [memo]
+results:
+  - atoms: ['(Memo 1 "my-cache")']
+stdout: ""
+errors: []
+terminates: true
+classification: same

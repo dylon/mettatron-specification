@@ -1,0 +1,8 @@
+description: "M09h strings: concat (using ++ or ATOM concat)"
+profile: kernel
+results:
+  - atoms: ["(a b c)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

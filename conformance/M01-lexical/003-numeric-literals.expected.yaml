@@ -1,0 +1,11 @@
+description: "M01 lexical: numeric literals — Long (positive, zero, negative) and Float"
+profile: kernel
+results:
+  - atoms: ["42"]
+  - atoms: ["0"]
+  - atoms: ["-7"]
+  - atoms: ["3.14"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,10 @@
+description: "M08 modules: same head-form appended produces multi-set"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(1 2)"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension

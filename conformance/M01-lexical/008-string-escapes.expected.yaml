@@ -1,0 +1,8 @@
+description: "M01 lexical: string with quotes/escapes"
+profile: kernel
+results:
+  - atoms: ["(a \" b)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

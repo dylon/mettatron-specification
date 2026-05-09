@@ -1,0 +1,9 @@
+description: "M09c arithmetic: absolute value"
+profile: kernel
+results:
+  - atoms: ["7"
+  - atoms: ["7"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,20 @@
+description: "PT control: with_mutex serialises body. MTT does not recognise (wraps); PT executes."
+profile: full
+results:
+  - atoms: ["(with_mutex shared-mutex 30)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation:
+  results: [["30"]]
+  stdout: "30\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: thread, scope: mutex, target: shared-mutex, payload: lock-then-eval}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

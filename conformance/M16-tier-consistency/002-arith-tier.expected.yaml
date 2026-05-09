@@ -1,0 +1,14 @@
+description: "M16 tier-consistency: arithmetic produces identical observation across normative tiers"
+profile: core
+results:
+  - atoms: ["10"]
+  - atoms: ["32"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: normative
+  jit2: normative

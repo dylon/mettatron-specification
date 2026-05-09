@@ -1,0 +1,9 @@
+description: "M01 lexical: boolean literals True/False"
+profile: kernel
+results:
+  - atoms: ["True"]
+  - atoms: ["False"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

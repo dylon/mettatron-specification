@@ -1,0 +1,13 @@
+description: "PT control: findall via collapse exhausts choice points; MTT and PT agree"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["(1 2 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+petta_observation: {results: [["(1 2 3)"]], stdout: "(1 2 3)\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

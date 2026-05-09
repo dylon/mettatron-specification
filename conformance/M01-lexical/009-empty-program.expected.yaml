@@ -1,0 +1,7 @@
+description: "M01 lexical: empty after comment"
+profile: kernel
+results: []
+stdout: ""
+errors: []
+terminates: true
+classification: same

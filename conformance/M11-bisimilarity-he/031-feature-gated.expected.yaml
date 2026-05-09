@@ -1,0 +1,9 @@
+description: "M11 MTT-HE-G1: feature-gated facility — gate-off behaviour, kernel arithmetic still works"
+profile: core
+results:
+  - atoms: ["3"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+ledger_id: MTT-HE-G1

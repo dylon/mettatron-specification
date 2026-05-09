@@ -1,0 +1,14 @@
+description: "M11 Ext-2: get-metatype on Error atom — empirically returns Expression (not Error as documented)"
+profile: core
+results:
+  - atoms: ["Expression"]    # empirical: returns Expression, not the Ext-2 documented Error
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+post_rebase_classification:
+  he_mtt: feature-gated
+  pt_mtt: feature-gated
+ledger_id: MTT-HE-002
+status: xfail
+status_reason: "Ext-2 'Error metatype' is documented but the empirical behaviour returns Expression. M11/002 already covers the (empty) variant; this fixture covers the explicit (Error _ _) form."

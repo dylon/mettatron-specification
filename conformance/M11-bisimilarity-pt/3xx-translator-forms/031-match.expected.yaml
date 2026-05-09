@@ -1,0 +1,23 @@
+description: "PT translator: match — translates space + body; pattern is data. MTT does not auto-add top-level atoms (per M04/002 finding) so match returns []; PT auto-adds via spec/03 dynamic-db semantics."
+profile: core
+results:
+  - atoms: ["(person alice 30)"]
+  - atoms: ["(person bob 25)"]
+  - atoms: []
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: feature-gated}
+petta_observation:
+  results: [["(alice 30)", "(bob 25)"]]
+  stdout: "(alice 30)\n(bob 25)\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Major PT-bisim divergence: PT auto-adds top-level atoms to the dynamic database (the canonical PeTTa semantics); MTT requires explicit add-atom."

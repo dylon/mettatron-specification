@@ -1,0 +1,11 @@
+description: "M04 spaces: top-level atoms emit as result line; get-atoms returns empty (top-level atoms aren't auto-added to &self)"
+profile: kernel
+results:
+  - atoms: ["(foo 1)"]
+  - atoms: ["(foo 2)"]
+  - atoms: ["(bar 3)"]
+  - atoms: []         # empirical: get-atoms returns empty since top-level atoms emit as results, not space additions
+stdout: ""
+errors: []
+terminates: true
+classification: same

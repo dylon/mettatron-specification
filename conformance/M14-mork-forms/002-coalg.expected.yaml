@@ -1,0 +1,10 @@
+description: "M14 MORK forms: coalg requires templates to be a (, _) conjunction; non-conjunction errors"
+profile: full
+features: [mork]
+results:
+  - atoms: ["(Error coalg templates must be a conjunction (,) ((bar $x)))"]
+stdout: ""
+errors: []
+terminates: true
+classification: mork-form-only
+ledger_id: MTT-HE-011

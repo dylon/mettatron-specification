@@ -1,0 +1,41 @@
+profile: core
+description: |
+  MeTTaTron Core profile. Kernel + complete stdlib + builtin modules
+  + grounded FFI + bisim-HE pinning + conformance-meta + tier-consistency
+  (kernel subset).
+spec_version: mettatron-spec-1.0.0-draft
+
+required_categories:
+  - M00-smoke
+  - M01-lexical
+  - M02-parsing
+  - M03-matching
+  - M04-spaces
+  - M05-kernel-semantics
+  - M06-interpreter
+  - M07-typing
+  - M08-modules
+  - M09a-stdlib-control
+  - M09b-stdlib-atom
+  - M09c-stdlib-arithmetic
+  - M09d-stdlib-comparison
+  - M09e-stdlib-logical
+  - M09f-stdlib-set
+  - M09g-stdlib-debug
+  - M09h-stdlib-strings
+  - M10-grounded-ffi
+  - M11-bisimilarity-he       # Ext-1..Ext-7 pinning
+  - M12-conformance-meta
+  - M16-tier-consistency      # kernel subset only at this profile
+
+required_features: []
+optional_features:
+  - mork
+  - rholang
+  - tier-2-jit
+  - memo
+  - git-import
+
+sub_profile: ST
+
+expected_failures: []

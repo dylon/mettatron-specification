@@ -1,0 +1,11 @@
+description: "M03 matching: M-VAR-FRESH — fresh variable binds to any matching atom"
+profile: kernel
+results:
+  - atoms: []                # rule definition
+  - atoms: ["42"]
+  - atoms: ['"hello"']
+  - atoms: ["(foo bar)"]     # bound as-is (no further reduction since (foo bar) has no rule)
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M04 spaces: new-space allocates a fresh SpaceHandle"
+profile: kernel
+results:
+  - atoms: ['(Space 1 "unnamed")']
+stdout: ""
+errors: []
+terminates: true
+classification: same

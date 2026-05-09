@@ -1,0 +1,21 @@
+description: "PT control: empty progn — translation-time failure. MTT errors with explicit message; PT errors with syntax_error."
+profile: core
+results:
+  - atoms: ["(Error progn requires at least 2 arguments, got 0. Usage: (progn expr1 expr2 [...]) (progn))"]
+stdout: ""
+errors: []
+terminates: true
+classification: text-cosmetic
+post_rebase_classification: {he_mtt: text-cosmetic, pt_mtt: text-cosmetic}
+petta_observation:
+  results: []
+  stdout: ""
+  stderr: "Syntax error: failed to process form: parsed(runnable,(progn),[progn])\n"
+  exit_code: 2
+  timed_out: false
+  exceptions: ["error(syntax_error(failed_to_process_form),translator)"]
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Both implementations reject (progn) with no arguments; the error shape differs (text-cosmetic)."

@@ -1,0 +1,9 @@
+description: "M06 interpreter: function frame opens, body evaluates, return restores"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: ["49"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

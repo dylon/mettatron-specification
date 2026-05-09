@@ -1,0 +1,10 @@
+description: "M00 smoke: string literal round-trip"
+profile: kernel
+results:
+  - atoms: ['"hello"']
+  - atoms: ['"world"']
+  - atoms: ['""']
+stdout: ""
+errors: []
+terminates: true
+classification: same

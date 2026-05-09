@@ -1,0 +1,8 @@
+description: "M09h strings: length-of via stringToChars"
+profile: kernel
+results:
+  - atoms: ["5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

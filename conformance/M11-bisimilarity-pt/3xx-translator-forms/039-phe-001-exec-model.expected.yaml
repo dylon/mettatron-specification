@@ -1,0 +1,11 @@
+description: "PHE-001 (Execution model): MTT runs Rust SECK; PT runs SWI-Prolog. Observation agrees."
+profile: kernel
+results:
+  - atoms: ["5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: PHE-001
+petta_observation: {results: [["5"]], stdout: "5\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

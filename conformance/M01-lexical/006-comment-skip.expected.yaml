@@ -1,0 +1,8 @@
+description: "M01 lexical: line comment is skipped"
+profile: kernel
+results:
+  - atoms: ["2"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

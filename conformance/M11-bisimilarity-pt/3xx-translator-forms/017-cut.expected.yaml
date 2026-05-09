@@ -1,0 +1,26 @@
+description: "PT translator: cut — emits Prolog ! within once(progn (xs) cut). MTT does not recognise once or cut as forms; PT runs both."
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(once cut)", "(once cut)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+petta_observation:
+  results: [["cut"]]
+  stdout: "cut\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT treats once/cut as user atoms (no kernel form match), so the (xs) multi-rule produces both branches with a literal (once cut) wrapper. PT cuts the second branch via once+cut. Real PT-bisim divergence on cut semantics."

@@ -1,0 +1,9 @@
+description: "M00 smoke: let / let* binding"
+profile: kernel
+results:
+  - atoms: ["6"]
+  - atoms: ["6"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

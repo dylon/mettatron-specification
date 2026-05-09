@@ -1,0 +1,8 @@
+description: "M05 kernel: Empty vs Error semantics distinct"
+profile: kernel
+results:
+  - atoms: ["(Error my-err)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,8 @@
+description: "M05 kernel: function/return wrapping"
+profile: kernel
+results:
+  - atoms: ["42"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

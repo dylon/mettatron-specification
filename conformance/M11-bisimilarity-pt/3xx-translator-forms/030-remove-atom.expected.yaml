@@ -1,0 +1,24 @@
+description: "PT translator: remove-atom — direct call. MTT and PT both report empty post-remove (PT genuinely removes; MTT remove-atom is a no-op per MTT-HE-008 but the get-atoms still returns empty in this case because top-level atoms don't auto-add)."
+profile: core
+results:
+  - atoms: ["()"]
+  - atoms: ["()"]
+  - atoms: []
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+ledger_id: MTT-HE-008
+petta_observation:
+  results: [["true"], ["true"]]
+  stdout: "true\ntrue\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: dynamic-db, scope: transaction-aware, target: "&self", payload: "(foo 1)"}, {index: 1, kind: dynamic-db, scope: transaction-aware, target: "&self", payload: remove}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "Both implementations return identical observations on this trivial program; PT silent-mode emits no get-atoms output for an empty space."

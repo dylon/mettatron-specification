@@ -1,0 +1,9 @@
+description: "M09f set: intersection-atom and subtraction-atom"
+profile: core
+results:
+  - atoms: ["(2 3)"]
+  - atoms: ["(1 3)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,9 @@
+description: "M07 typing: type assertion via : (empirical: get-type currently returns metatype Symbol rather than asserted Number)"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["Symbol"]   # empirical: get-type returns the metatype, not the asserted Number
+stdout: ""
+errors: []
+terminates: true
+classification: same

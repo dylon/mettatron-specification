@@ -1,0 +1,8 @@
+description: "M16 tier-consistency: string ops identical"
+profile: kernel
+results:
+  - atoms: ["(h i)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,13 @@
+description: "PT control: cut crossing a superpose. MTT does not implement once/cut; PT cuts second branch."
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(once cut)", "(once cut)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation: {results: [["cut"]], stdout: "cut\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

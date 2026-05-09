@@ -1,0 +1,21 @@
+description: "Ext-4: unary minus accepted, returns negation"
+profile: core
+features: []
+results:
+  - atoms: ["-5"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension     # legacy / pre-rebase he_mtt_class
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: same            # PT-canonical accepts unary -
+ledger_id: MTT-HE-004
+tiers:
+  tree-walker: normative
+  bytecode: normative
+  jit1: normative
+  jit2: normative
+he_observation:
+  errors:
+    - "(Error (- 5) IncorrectNumberOfArguments)"

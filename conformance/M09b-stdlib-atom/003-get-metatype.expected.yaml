@@ -1,0 +1,13 @@
+description: "M09b atom: get-metatype on each atom kind"
+profile: core
+results:
+  - atoms: ["Number"]
+  - atoms: ["String"]
+  - atoms: ["Bool"]
+  - atoms: ["Variable"]
+  - atoms: ["Expression"]
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

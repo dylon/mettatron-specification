@@ -1,0 +1,5 @@
+; M11 MTT-PT-004: PT predicate-style types (post-rebase canonical)
+(: foo Number)
+(: bar String)
+!(get-type foo)
+!(get-type bar)

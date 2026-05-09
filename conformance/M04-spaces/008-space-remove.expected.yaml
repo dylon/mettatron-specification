@@ -1,0 +1,10 @@
+description: "M04 spaces: remove-atom"
+profile: kernel
+results:
+  - atoms: ["()"
+  - atoms: ["()"]
+  - atoms: ["()"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

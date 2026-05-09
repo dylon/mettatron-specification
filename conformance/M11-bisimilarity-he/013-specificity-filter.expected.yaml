@@ -1,0 +1,12 @@
+description: "M11 MTT-HE-018 (deprecated): no specificity filter — both rules fire on (color red)"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["hot", "generic"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: same
+ledger_id: MTT-HE-018

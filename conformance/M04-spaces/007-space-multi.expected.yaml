@@ -1,0 +1,10 @@
+description: "M04 spaces: multiple atoms in space"
+profile: kernel
+results:
+  - atoms: ["()"
+  - atoms: ["()"]
+  - atoms: ["(1 2)"]]
+stdout: ""
+errors: []
+terminates: true
+classification: same

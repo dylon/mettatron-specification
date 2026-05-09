@@ -1,0 +1,10 @@
+description: "M07 typing: multi-type-per-atom (empirical: get-type returns metatype only)"
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

@@ -1,0 +1,12 @@
+description: "PHE-008 (Type system): MTT returns metatype Symbol; PT returns Number via smart dispatch"
+profile: core
+results:
+  - atoms: []
+  - atoms: ["Symbol"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-restriction, pt_mtt: feature-gated}
+ledger_id: PHE-008
+petta_observation: {results: [["Number"]], stdout: "Number\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

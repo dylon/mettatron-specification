@@ -1,0 +1,26 @@
+description: "PT translator: once — emits once(Conj). MTT does NOT recognise once as a translator form: it returns [(once 1), (once 2)] (literal applied to multi-rule); PT prunes to first answer (1)."
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(once 1)", "(once 2)"]
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification:
+  he_mtt: mettatron-semantic-extension
+  pt_mtt: mettatron-semantic-extension
+ledger_id: MTT-PT-S1
+petta_observation:
+  results: [["1"]]
+  stdout: "1\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli
+status_reason: "MTT does not recognise `once` as a kernel form (treats as user atom). PT special-form translation prunes to first answer. Classification: petta-semantic-difference because the semantic gap is not a feature gate."

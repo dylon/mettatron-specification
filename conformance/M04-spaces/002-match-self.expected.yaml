@@ -1,0 +1,10 @@
+description: "M04 spaces: match against &self with top-level atoms (no matches because atoms weren't added to space)"
+profile: kernel
+results:
+  - atoms: ["(person alice 30)"]
+  - atoms: ["(person bob 25)"]
+  - atoms: []          # match against empty space (top-level atoms aren't auto-added)
+stdout: ""
+errors: []
+terminates: true
+classification: same

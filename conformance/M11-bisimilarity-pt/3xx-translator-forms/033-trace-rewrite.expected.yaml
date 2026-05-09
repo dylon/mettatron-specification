@@ -1,0 +1,21 @@
+description: "PT stream-rewrite: trace! — (progn (println! A) B). MTT prints to stdout AND returns 42 (no rewrite needed); PT rewrites to progn and prints A then returns B."
+profile: core
+results:
+  - atoms: ["42"]
+stdout: '"debug-msg"
+'
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+petta_observation:
+  results: [["42"]]
+  stdout: "\"debug-msg\"\n42\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: [{index: 0, kind: stdout, scope: directive, target: stdout, payload: "\"debug-msg\""}]
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

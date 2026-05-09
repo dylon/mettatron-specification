@@ -1,0 +1,5 @@
+; Translator form (stream-rewrite): unique → (call (superpose (unique-atom (collapse X))))
+(= (xs) 1)
+(= (xs) 2)
+(= (xs) 1)
+!(unique (xs))

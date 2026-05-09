@@ -1,0 +1,15 @@
+{
+  "stdout": "",
+  "stderr": "",
+  "exit_code": 0,
+  "results": [
+    ["True"],
+    ["()"],
+    ["((parent alice bob) (child bob alice))"]
+  ],
+  "side_effects": [
+    {"kind": "space-mutation", "op": "add", "target": "&mork", "payload": "(parent alice bob)"},
+    {"kind": "mork-mutation", "op": "exec", "fired": 1, "antecedent": "(, (parent $p $c))", "consequent": "(child $c $p)"},
+    {"kind": "space-mutation", "op": "add", "target": "&mork", "payload": "(child bob alice)"}
+  ]
+}

@@ -1,0 +1,12 @@
+description: "M17 memo: cold cache returns computed value via 2-arg memo call"
+profile: full
+features:
+  - memo
+results:
+  - atoms: []   # rule definition (= ...) returns nothing
+  - atoms: ["25"]
+stdout: ""
+errors: []
+terminates: true
+classification: mettatron-semantic-extension
+ledger_id: MTT-HE-020

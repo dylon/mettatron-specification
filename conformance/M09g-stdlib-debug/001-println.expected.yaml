@@ -1,0 +1,9 @@
+description: "M09g debug: println! emits to stdout and returns ()"
+profile: core
+results:
+  - atoms: ["()"]
+  - atoms: ["()"]
+stdout: "hello\n42\n"
+errors: []
+terminates: true
+classification: same

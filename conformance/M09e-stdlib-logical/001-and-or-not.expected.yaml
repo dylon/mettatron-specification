@@ -1,0 +1,13 @@
+description: "M09e logical: and / or / not / xor truth tables"
+profile: core
+results:
+  - atoms: ["True"]
+  - atoms: ["False"]
+  - atoms: ["False"]
+  - atoms: ["False"]
+  - atoms: ["True"]
+  - atoms: ["False"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

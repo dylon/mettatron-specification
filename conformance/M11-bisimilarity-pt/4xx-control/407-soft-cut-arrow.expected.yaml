@@ -1,0 +1,12 @@
+description: "PT control: case dispatch on True/False keys. MTT returns [yes] then [] (case fails on second); PT matches second branch returning `no`."
+profile: core
+results:
+  - atoms: ["yes"]
+  - atoms: []
+stdout: ""
+errors: []
+terminates: true
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation: {results: [["yes"], ["no"]], stdout: "yes\nno\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}
+status_reason: "MTT's case fails to match the False branch (returns []); PT's case correctly unifies key `False` with the second branch pattern. Documented divergence."

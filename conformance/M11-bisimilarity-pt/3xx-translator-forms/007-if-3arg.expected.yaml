@@ -1,0 +1,23 @@
+description: "PT translator: if (3-arg) — Then on True, Else otherwise; MTT + PT agree"
+profile: core
+results:
+  - atoms: ["yes"]
+  - atoms: ["no"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification:
+  he_mtt: same
+  pt_mtt: same
+petta_observation:
+  results: [["yes"], ["no"]]
+  stdout: "yes\nno\n"
+  stderr: ""
+  exit_code: 0
+  timed_out: false
+  exceptions: []
+  side_effects: []
+  alpha_equivalent: true
+  effect_order_significant: false
+  observation_boundary: cli

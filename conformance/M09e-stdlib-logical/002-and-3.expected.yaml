@@ -1,0 +1,8 @@
+description: "M09e logical: and across 3 args"
+profile: kernel
+results:
+  - atoms: ["False"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

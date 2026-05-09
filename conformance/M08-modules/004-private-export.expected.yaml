@@ -1,0 +1,10 @@
+description: "M08 modules: private helper used in public function"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["13"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

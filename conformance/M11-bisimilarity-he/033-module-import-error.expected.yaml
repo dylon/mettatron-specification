@@ -1,0 +1,11 @@
+description: "M11 MTT-HE-M2: module import error path (host-dependent path component in error message)"
+profile: core
+results:
+  - atoms: ["<host-dependent error message>"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+ledger_id: MTT-HE-M2
+status: host-dependent
+status_reason: "Empirical error message contains the absolute filesystem path of the resolution attempt; comparator must normalise the path."

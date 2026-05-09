@@ -1,0 +1,11 @@
+description: "M11 MTT-HE-016: import! produces a host-dependent error when target file is missing (PT-style catch-and-fail)"
+profile: core
+results:
+  - atoms: ["<host-dependent error message; see status_reason>"]
+stdout: ""
+errors: []
+terminates: true
+classification: feature-gated
+ledger_id: MTT-HE-016
+status: host-dependent
+status_reason: "Empirical output contains the absolute filesystem path of the resolution attempt, which varies per checkout. Classified host-dependent; the comparator is expected to normalise the path component."

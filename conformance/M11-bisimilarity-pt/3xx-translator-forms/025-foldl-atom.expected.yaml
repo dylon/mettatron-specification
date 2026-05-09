@@ -1,0 +1,10 @@
+description: "PT translator: foldl-atom — SWI foldl over a tuple; MTT + PT agree"
+profile: core
+results:
+  - atoms: ["6"]
+stdout: ""
+errors: []
+terminates: true
+classification: same
+post_rebase_classification: {he_mtt: same, pt_mtt: same}
+petta_observation: {results: [["6"]], stdout: "6\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}

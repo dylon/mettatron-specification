@@ -1,0 +1,13 @@
+{
+  "test_id": "proptest/0061",
+  "program": "! (((0 \"\\t\" (+ True 10000000000.0)) (True (-9223372036854775808 True) () $n) _ 0.0) \"hello\" (False $x))\n",
+  "classification": {
+    "he_vs_mtt": "feature-gated",
+    "pt_vs_mtt": "feature-gated",
+    "he_vs_pt": "feature-gated"
+  },
+  "pt_only_effects": [],
+  "concept_id": null,
+  "j_claim": null,
+  "mismatch": null
+}

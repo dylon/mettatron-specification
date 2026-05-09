@@ -1,0 +1,8 @@
+description: "M09c arithmetic: divide by zero produces error"
+profile: kernel
+results:
+  - atoms: ["(Error (/ 1 0) Division-by-zero)"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

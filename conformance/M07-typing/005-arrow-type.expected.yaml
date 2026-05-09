@@ -1,0 +1,11 @@
+description: "M07 typing: arrow types and well-typed application"
+profile: kernel
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: ["(-> Number Number)"]
+  - atoms: ["5"]
+stdout: ""
+errors: []
+terminates: true
+classification: same

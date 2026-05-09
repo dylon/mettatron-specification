@@ -1,0 +1,15 @@
+description: "PT control: forall over a finite tuple. MTT does not recognise forall; PT runs forall/2 and returns false (Prolog forall semantics)."
+profile: core
+results:
+  - atoms: []
+  - atoms: []
+  - atoms: []
+  - atoms: ["(forall 1 ok)", "(forall 2 ok)", "(forall 3 ok)"]
+stdout: ""
+errors: []
+terminates: true
+order_significant: false
+classification: petta-semantic-difference
+post_rebase_classification: {he_mtt: mettatron-semantic-extension, pt_mtt: mettatron-semantic-extension}
+petta_observation: {results: [["false", "false", "false"]], stdout: "false\nfalse\nfalse\n", stderr: "", exit_code: 0, timed_out: false, exceptions: [], side_effects: [], alpha_equivalent: true, effect_order_significant: false, observation_boundary: cli}
+status_reason: "MTT treats forall as user atom and the multi-rule produces three (forall N ok) wrappers; PT runs forall/2 against the predicate (positive _) and returns `false` for each iteration of the forall driver."
